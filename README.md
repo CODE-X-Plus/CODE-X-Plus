@@ -3,7 +3,7 @@
 ## Visual Tour
 
 ### 1. Hero — *Turning Curiosity into Intelligent Ideas*
-![Hero Section](assets/Screenshot%202026-12-27%20085557.jpg)
+![Hero Section](C:\Users\sumit\Desktop\CodeX+\Navbar.png)
 A high-contrast, dark-mode opening anchored by a glowing neon half-circle arc and cosmic radial aura. Paired with a floating glassmorphic navigation bar, animated gradient typography, and a custom SVG call-to-action button (`EXPLORE MY WORKS!`) with a rotating neon border.
 
 ---
