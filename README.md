@@ -75,7 +75,7 @@
 ### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Step numbers (`01`, `02`, `03`)</strong></summary>
-  <h6></h6>The tiny muted labels at the top-left of each white card are currently hard to read at normal viewing size—bumping their font size and giving them a soft blue-to-violet accent will tie them directly to the *"strong foundation."* gradient.
+  <h6>The tiny muted labels at the top-left of each white card are currently hard to read at normal viewing size—bumping their font size and giving them a soft blue-to-violet accent will tie them directly to the *"strong foundation."* gradient.
   </h6>
 </details>
 
@@ -215,7 +215,7 @@
 ### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Start year check</strong></summary>  
-  <h6></h6>The card currently displays **`2025 — Present`**, while your B.Tech classes started in **August 2026**—update that to **`2026 — Present`** so your timeline matches your resume and LinkedIn profile.
+  <h6>The card currently displays **`2025 — Present`**, while your B.Tech classes started in **August 2026**—update that to **`2026 — Present`** so your timeline matches your resume and LinkedIn profile.
   </h6></details>
   
 <details>
