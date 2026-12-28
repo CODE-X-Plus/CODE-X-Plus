@@ -72,7 +72,7 @@
 | **02** | **BUILD** | Turning theory into small projects, experiments, and practical applications. |
 | **03** | **IMPROVE** | Learning from mistakes, refactoring code, and iterating toward stronger ideas. |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Step numbers (`01`, `02`, `03`)</strong></summary>
   <h6></h6>The tiny muted labels at the top-left of each white card are currently hard to read at normal viewing size—bumping their font size and giving them a soft blue-to-violet accent will tie them directly to the *"strong foundation."* gradient.
@@ -104,7 +104,7 @@
 | **Web Development** | Building | Responsive interfaces using HTML, CSS, and modern frontend techniques. |
 | **Problem Solving** | Developing | Logical thinking through programming challenges and experiments. |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Interactive hover state</strong></summary>
   <h6>The subtle lift and tilted icon badge on the **AI & Machine Learning** card work well—just make sure the same smooth hover transition is consistent across all four cards and doesn't leave one permanently raised on mobile/touch screens.
@@ -139,7 +139,7 @@
 | **ML EXPERIMENT** | `AI / ML` | An early machine learning experiment focused on understanding data and model predictions. | Resting dark card with quick-launch arrow |
 | **PORTFOLIO** | `Web` | A modern responsive website experiment combining design, animation, and frontend code. | Resting dark card with quick-launch arrow |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Text contrast</strong></summary>
   <h6>The subheadline (*"EVERY PROJECT IS AN OPPORTUNITY..."*) and the body text inside all three cards are very dark gray on a near-black background, making them hard to read. Bumping them up to a lighter muted gray (`#9ca3af` or `#a1a1aa`) will immediately improve legibility.
@@ -175,7 +175,7 @@
 | **Section Badge & Headline** | `+ My learning journey` + *"You steadily gain impactful momentum."* | Frames progress as cumulative rather than overnight |
 | **Supporting Caption** | *"NO NEED TO KNOW EVERYTHING AT ONCE. EVERY CONCEPT EXPANDS ON WHAT CAME BEFORE. EVERY PROJECT BUILDS ON THE LAST."* | Sets a grounded, student-first tone |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Caption contrast</strong></summary> 
   <h6>Just like the previous dark section, the sub-caption is very dim against the near-black backdrop; raising it to a soft cool gray (`#9ca3af`) will make the message much easier to read.
@@ -212,7 +212,7 @@
 | **Degree Card** | **Bachelor of Technology** — Computer Science & Engineering (`2025 — Present`) | Highlights your specialization interest in Artificial Intelligence and Machine Learning |
 | **Status Pill** | `Currently studying` soft lavender badge | Gives recruiters and collaborators immediate context on your timeline |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Start year check</strong></summary>  
   <h6></h6>The card currently displays **`2025 — Present`**, while your B.Tech classes started in **August 2026**—update that to **`2026 — Present`** so your timeline matches your resume and LinkedIn profile.
@@ -253,7 +253,7 @@
 | **Metric Card 2** | `04+` — *Areas exploring* | Maps directly to Python, AI & ML, Web Dev, and Problem Solving |
 | **Metric Card 3** | `∞` — *Things to learn* | Reinforces long-term curiosity over static credentials |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀CTA punctuation</strong></summary> 
   <h6> Notice `CONNECT WITH ME !` has a space before the exclamation mark (`ME !`); tightening it to `CONNECT WITH ME!` keeps the button typography crisp.
@@ -292,7 +292,7 @@ If that's the last screenshot, let me know and I can stitch all seven sections i
 | **Social Proof CTA 1** | `LinkedIn` | Connects visitors to your academic and internship profile |
 | **Repository CTA 2** | `GitHub` | Routes straight to your code under `CODE-X-Plus` |
 
-### 𖦹 Quick Design & Polish Notes
+### 📛 Quick Design & Polish Notes
 <details>
   <summary><strong>🌀Glow balance</strong></summary>
   <h6>The neon magenta-pink halos around the three white pill buttons pop nicely against the curved violet arc; keep hover states subtle (e.g., slight scale or glow intensity shift) so the buttons don't distract from the labels.
