@@ -21,7 +21,7 @@
 
 ---
 
-## ❯❯❯❯ Repository Structure & Polish Ideas 
+## ❯❯❯❯ ʀᴇᴘᴏꜱɪᴛᴏʀʏ ꜱᴛʀᴜᴄᴛᴜʀᴇ
 
 <details>
   <summary><strong>🌀Asset organization</strong></summary>
@@ -56,7 +56,7 @@
 
 
 ---
-## ❯❯❯❯ Learning in Public — Foundation Section
+## ❯❯❯❯ ʟᴇᴀʀɴɪɴɢ ɪɴ ᴘᴜʙʟɪᴄ — ꜰᴏᴜɴᴅᴀᴛɪᴏɴ ꜱᴇᴄᴛɪᴏɴ
 
 Transitioning smoothly from the dark violet hero into a clean light surface, this section introduces the core mindset behind your first year in CSE (AI & ML): **"Turning a first year into a strong foundation."**
 
@@ -87,7 +87,7 @@ Transitioning smoothly from the dark violet hero into a clean light surface, thi
 
 
 ---
-## ❯❯❯❯ Skills & Exploration — Fundamentals Section
+## ❯❯❯❯ ꜱᴋɪʟʟꜱ & ᴇxᴘʟᴏʀᴀᴛɪᴏɴ — ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ ꜱᴇᴄᴛɪᴏɴ
 
 This four-card grid highlights your current technical trajectory under the heading **"Building the fundamentals that matter."** — pairing concise descriptions with gradient progress indicators to show honest, real-time growth across core areas.
 
@@ -122,7 +122,8 @@ This four-card grid highlights your current technical trajectory under the headi
 
 
 ---
-## ❯❯❯❯ What I'm Building — Projects Section
+## ❯❯❯❯ ᴡʜᴀᴛ ɪ'ᴍ ʙᴜɪʟᴅɪɴɢ — ᴘʀᴏᴊᴇᴄᴛꜱ ꜱᴇᴄᴛɪᴏɴ
+
 
 Returning to the dark theme with ambient violet and teal glows, this section showcases hands-on experiments under the heading **"Small projects. Big learning."** — using interactive cards with category tags, quick-action play indicators, and an active spotlight state.
 
@@ -157,7 +158,7 @@ Returning to the dark theme with ambient violet and teal glows, this section sho
 
 
 ---
-## ❯❯❯❯ My Learning Journey — Momentum Section
+## ❯❯❯❯ ᴡʜᴀᴛ ɪ'ᴍ ʙᴜɪʟᴅɪɴɢ — ᴘʀᴏᴊᴇᴄᴛꜱ ꜱᴇᴄᴛɪᴏɴ
 
 Anchored by a luminous geometric ring in the dark canvas, this section reinforces long-term growth under the heading **"You steadily gain impactful momentum."** — reminding visitors that every concept builds on the last while the sticky pill navbar stays accessible.
 
@@ -193,7 +194,7 @@ Anchored by a luminous geometric ring in the dark canvas, this section reinforce
 
 
 ---
-## ❯❯❯❯ Education — Academic Background Section
+## ❯❯❯❯ ᴇᴅᴜᴄᴀᴛɪᴏɴ — ᴀᴄᴀᴅᴇᴍɪᴄ ʙᴀᴄᴋɢʀᴏᴜɴᴅ ꜱᴇᴄᴛɪᴏɴ
 
 Transitioning back to a bright lavender-accented surface, this section anchors your academic profile under the heading **"Starting with curiosity. Growing with consistency."** — displaying a clean, single-card timeline entry for your undergraduate degree.
 
@@ -229,7 +230,7 @@ Transitioning back to a bright lavender-accented surface, this section anchors y
 
 
 ---
-## ❯❯❯❯ Where I Am Now — Snapshot & CTA Section
+## ❯❯❯❯ ᴡʜᴇʀᴇ ɪ ᴀᴍ ɴᴏᴡ — ꜱɴᴀᴘꜱʜᴏᴛ & ᴄᴛᴀ ꜱᴇᴄᴛɪᴏɴ
 
 Returning to a deep dark canvas with blue-to-coral ambient lighting, this split-layout band closes the narrative arc under **"From learning concepts to building confidence."** — pairing an honest student statement and CTA with three compact metric cards.
 
@@ -268,7 +269,7 @@ If that's the last screenshot, let me know and I can stitch all seven sections i
 
 
 ---
-## ❯❯❯❯ What to Expect — Contact & Closing CTA Section
+## ❯❯❯❯ ᴡʜᴀᴛ ᴛᴏ ᴇxᴘᴇᴄᴛ — ᴄᴏɴᴛᴀᴄᴛ & ᴄʟᴏꜱɪɴɢ ᴄᴛᴀ ꜱᴇᴄᴛɪᴏɴ
 
 Framed by a curved violet horizon glow at the top of the dark canvas, this closing band brings the portfolio to a decisive finish under **"Let's build something meaningful."** — pairing a concise first-year pitch with three high-contrast pill buttons.
 
