@@ -3,13 +3,13 @@
 </p>
 
 ---
-# ❯❯❯❯ Sumit Midya — CSE (AI & ML) Portfolio
+# ❯❯❯❯ CSE (AI & ML)
 
-A dark-themed personal portfolio website built for **Sumit Midya**, a first-year B.Tech Computer Science and Engineering (AI & ML) student at **College of Engineering and Management, Kolaghat (CEMK)** (MAKAUT curriculum). The landing experience pairs a floating pill navigation bar and violet-glow hero backdrop with a clear focus on Python, machine learning, intelligent systems, and creative problem-solving.
+ᴀ ᴅᴀʀᴋ-ᴛʜᴇᴍᴇᴅ ᴘᴇʀꜱᴏɴᴀʟ ᴘᴏʀᴛꜰᴏʟɪᴏ ᴡᴇʙꜱɪᴛᴇ ʙᴜɪʟᴛ ꜰᴏʀ **ꜱᴜᴍɪᴛ ᴍɪᴅʏᴀ**, ᴀ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ʙ.ᴛᴇᴄʜ ᴄᴏᴍᴘᴜᴛᴇʀ ꜱᴄɪᴇɴᴄᴇ ᴀɴᴅ ᴇɴɢɪɴᴇᴇʀɪɴɢ (ᴀɪ & ᴍʟ) ꜱᴛᴜᴅᴇɴᴛ ᴀᴛ **ᴄᴏʟʟᴇɢᴇ ᴏꜰ ᴇɴɢɪɴᴇᴇʀɪɴɢ ᴀɴᴅ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ, ᴋᴏʟᴀɢʜᴀᴛ (ᴄᴇᴍᴋ)** (ᴍᴀᴋᴀᴜᴛ ᴄᴜʀʀɪᴄᴜʟᴜᴍ). ᴛʜᴇ ʟᴀɴᴅɪɴɢ ᴇxᴘᴇʀɪᴇɴᴄᴇ ᴘᴀɪʀꜱ ᴀ ꜰʟᴏᴀᴛɪɴɢ ᴘɪʟʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ʙᴀʀ ᴀɴᴅ ᴠɪᴏʟᴇᴛ-ɢʟᴏᴡ ʜᴇʀᴏ ʙᴀᴄᴋᴅʀᴏᴘ ᴡɪᴛʜ ᴀ ᴄʟᴇᴀʀ ꜰᴏᴄᴜꜱ ᴏɴ ᴘʏᴛʜᴏɴ, ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ, ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ, ᴀɴᴅ ᴄʀᴇᴀᴛɪᴠᴇ ᴘʀᴏʙʟᴇᴍ-ꜱᴏʟᴠɪɴɢ.
 
 ---
 
-## Hero & Navigation Highlights
+## 🇭​​🇪​​🇷​​🇴​ & ​🇳​​🇦​​🇻​​🇮​​🇬​​🇦​​🇹​​🇮​​🇴​​🇳​ ​🇭​​🇮​​🇬​​🇭​​🇱​​🇮​​🇬​​🇭​​🇹​​🇸​
 
 | Section / Element | What It Does | Visual & UX Role |
 | :--- | :--- | :--- |
@@ -21,12 +21,33 @@ A dark-themed personal portfolio website built for **Sumit Midya**, a first-year
 
 ---
 
-## ❯❯❯❯ Repository Structure & Polish Ideas
+## ❯❯❯❯ Repository Structure & Polish Ideas 
 
-* **Asset organization:** Store the hero capture as `assets/hero-preview.png` (or `docs/screenshot.png`) and embed it at the top of `README.md` with relative paths.
-* **Copy & UI polish:** Fix the minor hero CTA typo (`FXPLORF MY WORKS!` → `EXPLORE MY WORKS!`) and tighten contrast over the bright lower edge of *"intelligent ideas."* so legibility stays crisp on all displays.
-* **Sections to document:** Add short anchors or cards for coursework milestones (C programming, Engineering Mathematics, Physics, Graphics) and GitHub projects (`CODE-X-Plus`).
-* **Quick setup block:** Include local preview commands, deployment target (e.g., GitHub Pages), and a contact link once live.
+<details>
+  <summary><strong>🌀Asset organization</strong></summary>
+  <h6> ꜱᴛᴏʀᴇ ᴛʜᴇ ʜᴇʀᴏ ᴄᴀᴘᴛᴜʀᴇ ᴀꜱ `ᴀꜱꜱᴇᴛꜱ/ʜᴇʀᴏ-ᴘʀᴇᴠɪᴇᴡ.ᴘɴɢ` (ᴏʀ `ᴅᴏᴄꜱ/ꜱᴄʀᴇᴇɴꜱʜᴏᴛ.ᴘɴɢ`) ᴀɴᴅ ᴇᴍʙᴇᴅ ɪᴛ ᴀᴛ ᴛʜᴇ ᴛᴏᴘ ᴏꜰ `ʀᴇᴀᴅᴍᴇ.ᴍᴅ` ᴡɪᴛʜ ʀᴇʟᴀᴛɪᴠᴇ ᴘᴀᴛʜꜱ.
+  </h6>
+</details> 
+
+<details>
+  <summary><strong>🌀Copy & UI polish</strong></summary>
+  <h6> ꜰɪx ᴛʜᴇ ᴍɪɴᴏʀ ʜᴇʀᴏ ᴄᴛᴀ ᴛʏᴘᴏ (`ꜰxᴘʟᴏʀꜰ ᴍʏ ᴡᴏʀᴋꜱ!` → `ᴇxᴘʟᴏʀᴇ ᴍʏ ᴡᴏʀᴋꜱ!`) ᴀɴᴅ ᴛɪɢʜᴛᴇɴ ᴄᴏɴᴛʀᴀꜱᴛ ᴏᴠᴇʀ ᴛʜᴇ ʙʀɪɢʜᴛ ʟᴏᴡᴇʀ ᴇᴅɢᴇ ᴏꜰ *"ɪɴᴛᴇʟʟɪɢᴇɴᴛ ɪᴅᴇᴀꜱ."* ꜱᴏ ʟᴇɢɪʙɪʟɪᴛʏ ꜱᴛᴀʏꜱ ᴄʀɪꜱᴘ ᴏɴ ᴀʟʟ ᴅɪꜱᴘʟᴀʏꜱ.
+    </h6>
+</details> 
+ 
+<details>
+  <summary><strong>🌀Sections to document</strong></summary>
+  <h6>Add short anchors or cards for coursework milestones (C programming, Engineering Mathematics, Physics, Graphics) and GitHub projects (`CODE-X-Plus`).
+  </h6>
+  </details> 
+  
+<details>
+  <summary><strong>🌀Quick setup block</strong></summary>
+  <h6>Include local preview commands, deployment target (e.g., GitHub Pages), and a contact link once live.
+    </h6>
+</details>
+
+
 ---
 
 <p align="center">
@@ -46,8 +67,17 @@ Transitioning smoothly from the dark violet hero into a clean light surface, thi
 | **03** | **IMPROVE** | Learning from mistakes, refactoring code, and iterating toward stronger ideas. |
 
 ### Quick Design & Polish Notes
-* **Step numbers (`01`, `02`, `03`):** The tiny muted labels at the top-left of each white card are currently hard to read at normal viewing size—bumping their font size and giving them a soft blue-to-violet accent will tie them directly to the *"strong foundation."* gradient.
-* **Card separation:** Adding a subtle hairline border (`1px solid #e5e7eb`) or slightly stronger drop shadow will keep the three white cards from blending into the light background on brighter monitors.
+<details>
+  <summary><strong>🌀Step numbers (`01`, `02`, `03`)</strong></summary>
+  <h6></h6>The tiny muted labels at the top-left of each white card are currently hard to read at normal viewing size—bumping their font size and giving them a soft blue-to-violet accent will tie them directly to the *"strong foundation."* gradient.
+  </h6>
+</details>
+
+<details>
+  <summary><strong>🌀Card separation</strong></summary>
+  <h6>Adding a subtle hairline border (`1px solid #e5e7eb`) or slightly stronger drop shadow will keep the three white cards from blending into the light background on brighter monitors.
+  </h6>
+</details>
 
 ---
 
@@ -69,9 +99,20 @@ This four-card grid highlights your current technical trajectory under the headi
 | **Problem Solving** | Developing | Logical thinking through programming challenges and experiments. |
 
 ### Quick Design & Polish Notes
-* **Interactive hover state:** The subtle lift and tilted icon badge on the **AI & Machine Learning** card work well—just make sure the same smooth hover transition is consistent across all four cards and doesn't leave one permanently raised on mobile/touch screens.
-* **Color continuity:** The purple-to-coral gradient on *"that matter."* and the progress bars adds a nice visual shift from the blue-violet theme above; consider adding matching subtle icon hover tints or percentage/tooltips on the bars if you want extra interactivity.
-* **Coursework tie-in:** If you expand this section later, adding **C Programming** (since it's part of your first-year coursework) or a small "Tools & Tech" badge row underneath (e.g., Git, GitHub, VS Code) will round it out nicely.
+<details>
+  <summary><strong>🌀Interactive hover state</strong></summary>
+  <h6>The subtle lift and tilted icon badge on the **AI & Machine Learning** card work well—just make sure the same smooth hover transition is consistent across all four cards and doesn't leave one permanently raised on mobile/touch screens.
+    </h6></details>
+    
+<details>
+  <summary><strong>🌀Color continuity</strong></summary> 
+  <h6>The purple-to-coral gradient on *"that matter."* and the progress bars adds a nice visual shift from the blue-violet theme above; consider adding matching subtle icon hover tints or percentage/tooltips on the bars if you want extra interactivity.
+    </h6></details>
+    
+<details>
+  <summary><strong>🌀Coursework tie-in</strong></summary>
+  <h6>If you expand this section later, adding **C Programming** (since it's part of your first-year coursework) or a small "Tools & Tech" badge row underneath (e.g., Git, GitHub, VS Code) will round it out nicely.
+    </h6></details>
 
 ---
 
@@ -92,9 +133,21 @@ Returning to the dark theme with ambient violet and teal glows, this section sho
 | **PORTFOLIO** | `Web` | A modern responsive website experiment combining design, animation, and frontend code. | Resting dark card with quick-launch arrow |
 
 ### Quick Design & Polish Notes
-* **Text contrast:** The subheadline (*"EVERY PROJECT IS AN OPPORTUNITY..."*) and the body text inside all three cards are very dark gray on a near-black background, making them hard to read. Bumping them up to a lighter muted gray (`#9ca3af` or `#a1a1aa`) will immediately improve legibility.
-* **Action links:** Make sure the `Explore` button and the play-arrow icons link directly to live demos or specific GitHub repositories under your `CODE-X-Plus` account so visitors can inspect the code right away.
-* **Card consistency:** The active glow, violet ambient wash, and `Explore` button on the **PYTHON** card look sharp—apply that same hover/focus transition evenly to **ML EXPERIMENT** and **PORTFOLIO** so the whole row feels responsive.
+<details>
+  <summary><strong>🌀Text contrast</strong></summary>
+  <h6>The subheadline (*"EVERY PROJECT IS AN OPPORTUNITY..."*) and the body text inside all three cards are very dark gray on a near-black background, making them hard to read. Bumping them up to a lighter muted gray (`#9ca3af` or `#a1a1aa`) will immediately improve legibility.
+    </h6>
+</details>
+
+<details>
+  <summary><strong>🌀Action links</strong></summary>
+ <h6> Make sure the `Explore` button and the play-arrow icons link directly to live demos or specific GitHub repositories under your `CODE-X-Plus` account so visitors can inspect the code right away.
+ </h6></details>
+ 
+<details>
+  <summary><strong>🌀Card consistency</strong></summary>
+  <h6>The active glow, violet ambient wash, and `Explore` button on the **PYTHON** card look sharp—apply that same hover/focus transition evenly to **ML EXPERIMENT** and **PORTFOLIO** so the whole row feels responsive.
+  </h6></details>
 
 ---
 
@@ -116,9 +169,21 @@ Anchored by a luminous geometric ring in the dark canvas, this section reinforce
 | **Supporting Caption** | *"NO NEED TO KNOW EVERYTHING AT ONCE. EVERY CONCEPT EXPANDS ON WHAT CAME BEFORE. EVERY PROJECT BUILDS ON THE LAST."* | Sets a grounded, student-first tone |
 
 ### Quick Design & Polish Notes
-* **Caption contrast:** Just like the previous dark section, the sub-caption is very dim against the near-black backdrop; raising it to a soft cool gray (`#9ca3af`) will make the message much easier to read.
-* **Motion restraint:** If the geometric ring rotates or pulses on scroll, respect `prefers-reduced-motion` so users sensitive to animation get a calm static view.
-* **Navigation polish:** Keep the active nav link (`LEARNING`) highlighted when this band is in view so scroll-spy feedback matches the section badge.
+<details>
+  <summary><strong>🌀Caption contrast</strong></summary> 
+  <h6>Just like the previous dark section, the sub-caption is very dim against the near-black backdrop; raising it to a soft cool gray (`#9ca3af`) will make the message much easier to read.
+    </h6>
+</details>
+
+<details>
+  <summary><strong>🌀Motion restraint</strong></summary> 
+  <h6>If the geometric ring rotates or pulses on scroll, respect `prefers-reduced-motion` so users sensitive to animation get a calm static view.
+  </h6></details>
+  
+<details>
+  <summary><strong>🌀Navigation polish</strong></summary> 
+  <h6>Keep the active nav link (`LEARNING`) highlighted when this band is in view so scroll-spy feedback matches the section badge.
+  </h6></details>
 
 ---
 
@@ -141,9 +206,20 @@ Transitioning back to a bright lavender-accented surface, this section anchors y
 | **Status Pill** | `Currently studying` soft lavender badge | Gives recruiters and collaborators immediate context on your timeline |
 
 ### Quick Design & Polish Notes
-* **Start year check:** The card currently displays **`2025 — Present`**, while your B.Tech classes started in **August 2026**—update that to **`2026 — Present`** so your timeline matches your resume and LinkedIn profile.
-* **Institution detail:** Adding **College of Engineering and Management, Kolaghat (CEMK)** and **MAKAUT** directly beneath *"Computer Science & Engineering"* makes the card immediately credible for internships and collaborations.
-* **Card border:** Just like your foundation cards above, adding a faint `1px` border or slightly deeper shadow keeps the white education card crisp against the soft white background.
+<details>
+  <summary><strong>🌀Start year check</strong></summary>  
+  <h6></h6>The card currently displays **`2025 — Present`**, while your B.Tech classes started in **August 2026**—update that to **`2026 — Present`** so your timeline matches your resume and LinkedIn profile.
+  </h6></details>
+  
+<details>
+  <summary><strong>🌀Institution detail</strong></summary> 
+   <h6>Adding **College of Engineering and Management, Kolaghat (CEMK)** and **MAKAUT** directly beneath *"Computer Science & Engineering"* makes the card immediately credible for internships and collaborations.
+   </h6></details>
+   
+<details>
+  <summary><strong>🌀Card border</strong></summary>  
+   <h6>Just like your foundation cards above, adding a faint `1px` border or slightly deeper shadow keeps the white education card crisp against the soft white background.
+   </h6></details>
 
 ---
 
@@ -167,9 +243,18 @@ Returning to a deep dark canvas with blue-to-coral ambient lighting, this split-
 | **Metric Card 3** | `∞` — *Things to learn* | Reinforces long-term curiosity over static credentials |
 
 ### Quick Design & Polish Notes
-* **CTA punctuation:** Notice `CONNECT WITH ME !` has a space before the exclamation mark (`ME !`); tightening it to `CONNECT WITH ME!` keeps the button typography crisp.
-* **Card borders & hover states:** Adding a subtle `1px` border (`rgba(255, 255, 255, 0.08)`) and gentle ambient tint on hover will help the three dark metric tiles stand out cleanly against the side glow.
-* **Direct contact routing:** Wire `CONNECT WITH ME!` to an anchor (`#contact`), email link, or GitHub/LinkedIn profile (`CODE-X-Plus`) so it works immediately in static hosting like GitHub Pages.
+<details>
+  <summary><strong>🌀CTA punctuation</strong></summary> 
+  <h6> Notice `CONNECT WITH ME !` has a space before the exclamation mark (`ME !`); tightening it to `CONNECT WITH ME!` keeps the button typography crisp.
+  </h6></details>
+<details>
+  <summary><strong>🌀Card borders & hover states</strong></summary> 
+  <h6> Adding a subtle `1px` border (`rgba(255, 255, 255, 0.08)`) and gentle ambient tint on hover will help the three dark metric tiles stand out cleanly against the side glow.
+  </h6></details>
+<details>
+  <summary><strong>🌀Direct contact routing</strong></summary>
+  <h6> Wire `CONNECT WITH ME!` to an anchor (`#contact`), email link, or GitHub/LinkedIn profile (`CODE-X-Plus`) so it works immediately in static hosting like GitHub Pages.
+  </h6></details>
 
 ```[cite: 8]
 If that's the last screenshot, let me know and I can stitch all seven sections into one ready-to-paste `README.md` with badges, folder tree, and local run instructions.
@@ -196,9 +281,21 @@ Framed by a curved violet horizon glow at the top of the dark canvas, this closi
 | **Repository CTA 2** | `GitHub` | Routes straight to your code under `CODE-X-Plus` |
 
 ### Quick Design & Polish Notes
-* **Glow balance:** The neon magenta-pink halos around the three white pill buttons pop nicely against the curved violet arc; keep hover states subtle (e.g., slight scale or glow intensity shift) so the buttons don't distract from the labels.
-* **Link hygiene:** Add `target="_blank" rel="noopener noreferrer"` on the external `LinkedIn` and `GitHub` links, and verify the `Email Me` link uses a valid address before publishing.
-* **Footer wrap-up:** If you have a slim copyright/footer bar below this band (e.g., CEMK / MAKAUT + `CODE-X-Plus`), link it directly in the `README.md` footer too.
+<details>
+  <summary><strong>🌀Glow balance</strong></summary>
+  <h6>The neon magenta-pink halos around the three white pill buttons pop nicely against the curved violet arc; keep hover states subtle (e.g., slight scale or glow intensity shift) so the buttons don't distract from the labels.
+  </h6></details>
+  
+<details>
+  <summary><strong>🌀Link hygiene</strong></summary>
+  <h6>Add `target="_blank" rel="noopener noreferrer"` on the external `LinkedIn` and `GitHub` links, and verify the `Email Me` link uses a valid address before publishing.
+  </h6></details>
+  
+<details>
+  <summary><strong>🌀Footer wrap-up</strong></summary>
+  <h6>If you have a slim copyright/footer bar below this band (e.g., CEMK / MAKAUT + `CODE-X-Plus`), link it directly in the `README.md` footer too.
+  </h6></details>
+  
 ```[cite: 8]
 
 ---
