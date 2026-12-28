@@ -344,3 +344,5 @@ A dark-and-light alternating personal portfolio website for **Sumit Midya**, a f
 ├── scripts/
 └── README.md
 ```
+## ❯❯❯❯ LICENSE [MIT]
+This project is licensed under [MIT License](LICENSE.md).
