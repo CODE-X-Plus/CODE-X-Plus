@@ -67,11 +67,11 @@
 </h6>
 
 
-| Pillar | Card Label | Focus Area |
+| <sub>**Pillar**</sub> | <sub>**Card Label**</sub> | <sub>**Focus Area**</sub> |
 | :--- | :--- | :--- |
-| **01** | **LEARN** | Building a base in programming fundamentals, algorithms, mathematics, and the core ideas behind intelligent systems. |
-| **02** | **BUILD** | Turning theory into small projects, experiments, and practical applications. |
-| **03** | **IMPROVE** | Learning from mistakes, refactoring code, and iterating toward stronger ideas. |
+| <sub>`01`</sub> | <sub>**LEARN**</sub> | <sub>Building a base in programming fundamentals, algorithms, mathematics, and the core ideas behind intelligent systems.</sub> |
+| <sub>`02`</sub> | <sub>**BUILD**</sub> | <sub>Turning theory into small projects, experiments, and practical applications.</sub> |
+| <sub>`03`</sub> | <sub>**IMPROVE**</sub> | <sub>Learning from mistakes, refactoring code, and iterating toward stronger ideas.</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
@@ -98,12 +98,12 @@
 
 ​<h6>ᴘʀᴇꜱᴇɴᴛᴇᴅ ᴀꜱ ᴀ ꜱᴛʀᴜᴄᴛᴜʀᴇᴅ ꜰᴏᴜʀ-ᴄᴀʀᴅ ɢʀɪᴅ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅɪɴɢ "ʙᴜɪʟᴅɪɴɢ ᴛʜᴇ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ ᴛʜᴀᴛ ᴍᴀᴛᴛᴇʀ," ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ᴏꜰꜰᴇʀꜱ ᴀɴ ʜᴏɴᴇꜱᴛ, ʀᴇᴀʟ-ᴛɪᴍᴇ ꜱɴᴀᴘꜱʜᴏᴛ ᴏꜰ ꜱᴜᴍɪᴛ'ꜱ ᴄᴜʀʀᴇɴᴛ ᴛᴇᴄʜɴɪᴄᴀʟ ᴛʀᴀᴊᴇᴄᴛᴏʀʏ. ᴇᴀᴄʜ ᴄᴀʀᴅ ᴘᴀɪʀꜱ ᴄᴏɴᴄɪꜱᴇ ᴅᴇꜱᴄʀɪᴘᴛɪᴏɴꜱ ᴡɪᴛʜ ɢʀᴀᴅɪᴇɴᴛ ᴘʀᴏɢʀᴇꜱꜱ ɪɴᴅɪᴄᴀᴛᴏʀꜱ, ɪɴᴛᴇʀᴀᴄᴛɪᴠᴇ ʜᴏᴠᴇʀ ꜱᴛᴀᴛᴇꜱ, ᴀɴᴅ ᴄᴏʜᴇꜱɪᴠᴇ ᴄᴏʟᴏʀ ᴄᴏɴᴛɪɴᴜɪᴛʏ ᴛʜᴀᴛ ᴛɪᴇꜱ ᴅɪʀᴇᴄᴛʟʏ ʙᴀᴄᴋ ᴛᴏ ᴏɴɢᴏɪɴɢ ᴄᴏᴜʀꜱᴇᴡᴏʀᴋ:   ᴘʏᴛʜᴏɴ (ʟᴇᴀʀɴɪɴɢ): ᴄᴇɴᴛᴇʀᴇᴅ ᴏɴ ᴍᴀꜱᴛᴇʀɪɴɢ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ, ꜰᴜɴᴄᴛɪᴏɴꜱ, ᴅᴀᴛᴀ ꜱᴛʀᴜᴄᴛᴜʀᴇꜱ, ᴀɴᴅ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴘʀᴏʙʟᴇᴍ-ꜱᴏʟᴠɪɴɢ ᴛᴇᴄʜɴɪQᴜᴇꜱ.ᴀɪ & ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ (ᴇxᴘʟᴏʀɪɴɢ): ᴅᴇᴅɪᴄᴀᴛᴇᴅ ᴛᴏ ᴜɴᴅᴇʀꜱᴛᴀɴᴅɪɴɢ ᴄᴏʀᴇ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ ᴄᴏɴᴄᴇᴘᴛꜱ, ᴡᴏʀᴋɪɴɢ ᴡɪᴛʜ ᴅᴀᴛᴀꜱᴇᴛꜱ, ᴇxᴘʟᴏʀɪɴɢ ᴍᴏᴅᴇʟꜱ, ᴀɴᴅ ꜱᴛᴜᴅʏɪɴɢ ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ.ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ (ʙᴜɪʟᴅɪɴɢ): ꜰᴏᴄᴜꜱᴇᴅ ᴏɴ ᴄʀᴀꜰᴛɪɴɢ ᴄʟᴇᴀɴ, ʀᴇꜱᴘᴏɴꜱɪᴠᴇ ɪɴᴛᴇʀꜰᴀᴄᴇꜱ ᴜꜱɪɴɢ ʜᴛᴍʟ, ᴄꜱꜱ, ᴀɴᴅ ᴍᴏᴅᴇʀɴ ꜰʀᴏɴᴛᴇɴᴅ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴛᴇᴄʜɴɪQᴜᴇꜱ.ᴘʀᴏʙʟᴇᴍ ꜱᴏʟᴠɪɴɢ (ᴅᴇᴠᴇʟᴏᴘɪɴɢ): ꜱᴛʀᴇɴɢᴛʜᴇɴᴇᴅ ᴛʜʀᴏᴜɢʜ ʟᴏɢɪᴄᴀʟ ᴛʜɪɴᴋɪɴɢ, ꜱᴛʀᴜᴄᴛᴜʀᴇᴅ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ᴄʜᴀʟʟᴇɴɢᴇꜱ, ᴀɴᴅ ʀᴇɢᴜʟᴀʀ ᴄᴏᴅɪɴɢ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ.</h6>
 
-| Skill Area | Stage | Current Focus |
+| <sub>**Skill Area**</sub> | <sub>**Stage**</sub> | <sub>**Current Focus**</sub> |
 | :--- | :--- | :--- |
-| **Python** | Learning | Programming fundamentals, functions, data structures, and problem solving. |
-| **AI & Machine Learning** | Exploring | Machine learning concepts, datasets, models, and intelligent systems. |
-| **Web Development** | Building | Responsive interfaces using HTML, CSS, and modern frontend techniques. |
-| **Problem Solving** | Developing | Logical thinking through programming challenges and experiments. |
+| <sub>**Python**</sub> | <sub>`Learning`</sub> | <sub>Programming fundamentals, functions, data structures, and problem solving.</sub> |
+| <sub>**AI & Machine Learning**</sub> | <sub>`Exploring`</sub> | <sub>Machine learning concepts, datasets, models, and intelligent systems.</sub> |
+| <sub>**Web Development**</sub> | <sub>`Building`</sub> | <sub>Responsive interfaces using HTML, CSS, and modern frontend techniques.</sub> |
+| <sub>**Problem Solving**</sub> | <sub>`Developing`</sub> | <sub>Logical thinking through programming challenges and experiments.</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
@@ -135,11 +135,11 @@
 <h6>ᴍᴏᴠɪɴɢ ɪɴᴛᴏ ᴛʜᴇ ʜᴀɴᴅꜱ-ᴏɴ ꜱʜᴏᴡᴄᴀꜱᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ʜɪɢʜʟɪɢʜᴛꜱ ᴘʀᴀᴄᴛɪᴄᴀʟ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ ᴛʜᴀᴛ ᴛᴜʀɴ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴄᴏɴᴄᴇᴘᴛꜱ ɪɴᴛᴏ ᴡᴏʀᴋɪɴɢ ᴄᴏᴅᴇ. ᴛʜᴇ ᴘʀᴏᴊᴇᴄᴛ ɢʀɪᴅ ʙᴀʟᴀɴᴄᴇꜱ ᴀᴄᴛɪᴠᴇ ᴠɪꜱᴜᴀʟ ꜰᴏᴄᴜꜱ ᴡɪᴛʜ ᴄʟᴇᴀɴ, ꜱᴄᴀɴɴᴀʙʟᴇ ʀᴇꜱᴛɪɴɢ ᴄᴀʀᴅꜱ ᴛᴏ ɢᴜɪᴅᴇ ᴠɪꜱɪᴛᴏʀ ᴀᴛᴛᴇɴᴛɪᴏɴ ɴᴀᴛᴜʀᴀʟʟʏ:   ᴘʏᴛʜᴏɴ (ᴘʏᴛʜᴏɴ): ᴀ ᴄᴜʀᴀᴛᴇᴅ ᴄᴏʟʟᴇᴄᴛɪᴏɴ ᴏꜰ ᴘʏᴛʜᴏɴ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ, ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ᴇxᴇʀᴄɪꜱᴇꜱ, ᴀɴᴅ ꜱᴍᴀʟʟ ᴜᴛɪʟɪᴛʏ ꜱᴄʀɪᴘᴛꜱ. ᴠɪꜱᴜᴀʟʟʏ, ᴛʜɪꜱ ᴄᴀʀᴅ ꜱᴇʀᴠᴇꜱ ᴀꜱ ᴛʜᴇ ᴀᴄᴛɪᴠᴇ ꜱᴘᴏᴛʟɪɢʜᴛ—ꜰᴇᴀᴛᴜʀɪɴɢ ᴀ ɢʟᴏᴡɪɴɢ ʙᴏʀᴅᴇʀ ᴏɴ ʜᴏᴠᴇʀ, ᴀ ʀᴇᴅ ᴀᴄᴛɪᴏɴ ɪᴄᴏɴ, ᴀɴᴅ ᴀ ᴘʀᴏᴍɪɴᴇɴᴛ ɢʀᴀᴅɪᴇɴᴛ ᴇxᴘʟᴏʀᴇ ʙᴜᴛᴛᴏɴ.ᴍʟ ᴇxᴘᴇʀɪᴍᴇɴᴛ (ᴀɪ / ᴍʟ): ᴀɴ ᴇᴀʀʟʏ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ ᴇxᴘᴇʀɪᴍᴇɴᴛ ꜰᴏᴄᴜꜱᴇᴅ ᴏɴ ᴇxᴘʟᴏʀɪɴɢ ᴅᴀᴛᴀ ᴘɪᴘᴇʟɪɴᴇꜱ ᴀɴᴅ ᴜɴᴅᴇʀꜱᴛᴀɴᴅɪɴɢ ʜᴏᴡ ᴍᴏᴅᴇʟꜱ ɢᴇɴᴇʀᴀᴛᴇ ᴘʀᴇᴅɪᴄᴛɪᴏɴꜱ. ɪᴛ ɪꜱ ᴘʀᴇꜱᴇɴᴛᴇᴅ ᴀꜱ ᴀ ʀᴇꜱᴛɪɴɢ ᴅᴀʀᴋ ᴄᴀʀᴅ ᴄᴏᴍᴘʟᴇᴛᴇ ᴡɪᴛʜ ᴀ Qᴜɪᴄᴋ-ʟᴀᴜɴᴄʜ ᴀʀʀᴏᴡ.ᴘᴏʀᴛꜰᴏʟɪᴏ (ᴡᴇʙ): ᴀ ᴍᴏᴅᴇʀɴ, ʀᴇꜱᴘᴏɴꜱɪᴠᴇ ᴡᴇʙꜱɪᴛᴇ ᴇxᴘᴇʀɪᴍᴇɴᴛ ᴛʜᴀᴛ ʙʟᴇɴᴅꜱ ᴠɪꜱᴜᴀʟ ᴅᴇꜱɪɢɴ, ꜱᴍᴏᴏᴛʜ ᴀɴɪᴍᴀᴛɪᴏɴ, ᴀɴᴅ ᴄʟᴇᴀɴ ꜰʀᴏɴᴛᴇɴᴅ ᴄᴏᴅᴇ. ʟɪᴋᴇ ᴛʜᴇ ᴍʟ ᴇxᴘᴇʀɪᴍᴇɴᴛ, ɪᴛ ꜱɪᴛꜱ ᴀꜱ ᴀ ʀᴇꜱᴛɪɴɢ ᴅᴀʀᴋ ᴄᴀʀᴅ ᴡɪᴛʜ ᴀ Qᴜɪᴄᴋ-ʟᴀᴜɴᴄʜ ᴀʀʀᴏᴡ ꜰᴏʀ ꜱᴇᴀᴍʟᴇꜱꜱ ɴᴀᴠɪɢᴀᴛɪᴏɴ.
 </h6>
 
-| Project Card | Category | Description | State / Action |
+| <sub>**Project Card**</sub> | <sub>**Category**</sub> | <sub>**Description**</sub> | <sub>**State / Action**</sub> |
 | :--- | :--- | :--- | :--- |
-| **PYTHON** | `Python` | A collection of Python experiments, programming exercises, and small utilities. | Active/hovered spotlight with glowing border, red action icon, and `Explore` gradient button |
-| **ML EXPERIMENT** | `AI / ML` | An early machine learning experiment focused on understanding data and model predictions. | Resting dark card with quick-launch arrow |
-| **PORTFOLIO** | `Web` | A modern responsive website experiment combining design, animation, and frontend code. | Resting dark card with quick-launch arrow |
+| <sub>**PYTHON**</sub> | <sub>`Python`</sub> | <sub>A collection of Python experiments, programming exercises, and small utilities.</sub> | <sub>Active/hovered spotlight with glowing border, red action icon, and `Explore` gradient button</sub> |
+| <sub>**ML EXPERIMENT**</sub> | <sub>`AI / ML`</sub> | <sub>An early machine learning experiment focused on understanding data and model predictions.</sub> | <sub>Resting dark card with quick-launch arrow</sub> |
+| <sub>**PORTFOLIO**</sub> | <sub>`Web`</sub> | <sub>A modern responsive website experiment combining design, animation, and frontend code.</sub> | <sub>Resting dark card with quick-launch arrow</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
@@ -170,12 +170,12 @@
 
 ​<h6>ᴀɴᴄʜᴏʀᴇᴅ ʙʏ ᴀ ʟᴜᴍɪɴᴏᴜꜱ ɢᴇᴏᴍᴇᴛʀɪᴄ ʀɪɴɢ ꜱᴇᴛ ᴀɢᴀɪɴꜱᴛ ᴀ ᴅᴀʀᴋ ᴄᴀɴᴠᴀꜱ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴛʜᴇ ᴛʜᴇᴍᴇ ᴏꜰ ʟᴏɴɢ-ᴛᴇʀᴍ, ᴄᴜᴍᴜʟᴀᴛɪᴠᴇ ɢʀᴏᴡᴛʜ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅʟɪɴᴇ "ʏᴏᴜ ꜱᴛᴇᴀᴅɪʟʏ ɢᴀɪɴ ɪᴍᴘᴀᴄᴛꜰᴜʟ ᴍᴏᴍᴇɴᴛᴜᴍ." ᴀꜱ ᴠɪꜱɪᴛᴏʀꜱ ꜱᴄʀᴏʟʟ ᴅᴇᴇᴘʟʏ ɪɴᴛᴏ ᴛʜᴇ ꜱᴛᴏʀʏ, ᴀ ꜱᴛɪᴄᴋʏ ᴘɪʟʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ʙᴀʀ ʀᴇᴍᴀɪɴꜱ ᴀᴄᴄᴇꜱꜱɪʙʟᴇ, ʀᴇ-ꜱᴜʀꜰᴀᴄɪɴɢ ᴀʙᴏᴜᴛ, ꜱᴋɪʟʟꜱ, ᴘʀᴏᴊᴇᴄᴛꜱ, ʟᴇᴀʀɴɪɴɢ, ᴀɴᴅ ʟᴇᴛ'ꜱ ᴛᴀʟᴋ ꜱᴏ ᴛᴏᴘ-ʟᴇᴠᴇʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ɪꜱ ᴀʟᴡᴀʏꜱ ᴡɪᴛʜɪɴ ʀᴇᴀᴄʜ.   ᴀᴛ ᴛʜᴇ ᴄᴇɴᴛᴇʀ ᴏꜰ ᴛʜᴇ ᴠɪꜱᴜᴀʟ ᴄᴏᴍᴘᴏꜱɪᴛɪᴏɴ ꜱɪᴛꜱ ᴀ ɢʟᴏᴡɪɴɢ ᴀᴍʙᴇʀ-ᴛᴏ-ᴠɪᴏʟᴇᴛ ᴄɪʀᴄᴜʟᴀʀ ʀɪɴɢ ᴡɪᴛʜ ᴀ ʀᴀᴅɪᴀʟ ʟᴀᴛᴛɪᴄᴇ ᴀɴᴅ ᴀ ʙʀɪɢʜᴛ ᴄᴏʀᴇ, ᴀᴄᴛɪɴɢ ᴀꜱ ᴀ ᴍᴇᴛᴀᴘʜᴏʀ ꜰᴏʀ ɪᴛᴇʀᴀᴛɪᴠᴇ ʟᴇᴀʀɴɪɴɢ. ᴘᴀɪʀᴇᴅ ᴡɪᴛʜ ᴛʜᴇ + ᴍʏ ʟᴇᴀʀɴɪɴɢ ᴊᴏᴜʀɴᴇʏ ʙᴀᴅɢᴇ, ᴛʜᴇ ꜱᴇᴄᴛɪᴏɴ ꜰʀᴀᴍᴇꜱ ᴘʀᴏɢʀᴇꜱꜱ ᴀꜱ ꜱᴏᴍᴇᴛʜɪɴɢ ʙᴜɪʟᴛ ꜱᴛᴇᴀᴅɪʟʏ ʀᴀᴛʜᴇʀ ᴛʜᴀɴ ᴏᴠᴇʀɴɪɢʜᴛ. ɪᴛꜱ ꜱᴜᴘᴘᴏʀᴛɪɴɢ ᴄᴀᴘᴛɪᴏɴ ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴀ ɢʀᴏᴜɴᴅᴇᴅ, ꜱᴛᴜᴅᴇɴᴛ-ꜰɪʀꜱᴛ ᴛᴏɴᴇ: "ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴋɴᴏᴡ ᴇᴠᴇʀʏᴛʜɪɴɢ ᴀᴛ ᴏɴᴄᴇ. ᴇᴠᴇʀʏ ᴄᴏɴᴄᴇᴘᴛ ᴇxᴘᴀɴᴅꜱ ᴏɴ ᴡʜᴀᴛ ᴄᴀᴍᴇ ʙᴇꜰᴏʀᴇ. ᴇᴠᴇʀʏ ᴘʀᴏᴊᴇᴄᴛ ʙᴜɪʟᴅꜱ ᴏɴ ᴛʜᴇ ʟᴀꜱᴛ."</h6>
 
-| Element | Role | Visual & UX Takeaway |
+| <sub>**Element**</sub> | <sub>**Role**</sub> | <sub>**Visual & UX Takeaway**</sub> |
 | :--- | :--- | :--- |
-| **Sticky Pill Navbar** | Re-surfaces `ABOUT`, `SKILLS`, `PROJECTS`, `LEARNING`, and `LET'S TALK` | Preserves top-level navigation during deep scroll |
-| **Geometric Ring Visual** | Glowing amber-to-violet circular ring with radial lattice and bright core | Acts as a visual anchor symbolizing iterative learning |
-| **Section Badge & Headline** | `+ My learning journey` + *"You steadily gain impactful momentum."* | Frames progress as cumulative rather than overnight |
-| **Supporting Caption** | *"NO NEED TO KNOW EVERYTHING AT ONCE. EVERY CONCEPT EXPANDS ON WHAT CAME BEFORE. EVERY PROJECT BUILDS ON THE LAST."* | Sets a grounded, student-first tone |
+| <sub>**Sticky Pill Navbar**</sub> | <sub>Re-surfaces `ABOUT` · `SKILLS` · `PROJECTS` · `LEARNING` · `LET'S TALK`</sub> | <sub>Preserves top-level navigation during deep scroll</sub> |
+| <sub>**Geometric Ring Visual**</sub> | <sub>Glowing amber-to-violet circular ring with radial lattice and bright core</sub> | <sub>Acts as a visual anchor symbolizing iterative learning</sub> |
+| <sub>**Section Badge & Headline**</sub> | <sub>`+ My learning journey` + *"You steadily gain impactful momentum."*</sub> | <sub>Frames progress as cumulative rather than overnight</sub> |
+| <sub>**Supporting Caption**</sub> | <sub>*"No need to know everything at once. Every concept expands on what came before. Every project builds on the last."*</sub> | <sub>Sets a grounded, student-first tone</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
@@ -206,13 +206,13 @@
 
 <h6>ᴛʀᴀɴꜱɪᴛɪᴏɴɪɴɢ ʙᴀᴄᴋ ᴛᴏ ᴀ ʙʀɪɢʜᴛ, ʟᴀᴠᴇɴᴅᴇʀ-ᴀᴄᴄᴇɴᴛᴇᴅ ꜱᴜʀꜰᴀᴄᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ᴀɴᴄʜᴏʀꜱ ꜱᴜᴍɪᴛ'ꜱ ᴀᴄᴀᴅᴇᴍɪᴄ ᴘʀᴏꜰɪʟᴇ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅɪɴɢ "ꜱᴛᴀʀᴛɪɴɢ ᴡɪᴛʜ ᴄᴜʀɪᴏꜱɪᴛʏ. ɢʀᴏᴡɪɴɢ ᴡɪᴛʜ ᴄᴏɴꜱɪꜱᴛᴇɴᴄʏ." ᴀɴ ᴇᴅᴜᴄᴀᴛɪᴏɴ ᴘɪʟʟ ʙᴀᴅɢᴇ ᴀᴄᴄᴇɴᴛᴇᴅ ᴡɪᴛʜ ᴀ ɢʀᴀᴅᴜᴀᴛɪᴏɴ ᴄᴀᴘ ɪᴄᴏɴ ᴄʟᴇᴀʀʟʏ ꜱᴇᴘᴀʀᴀᴛᴇꜱ ꜰᴏʀᴍᴀʟ ᴀᴄᴀᴅᴇᴍɪᴄ ᴄʀᴇᴅᴇɴᴛɪᴀʟꜱ ꜰʀᴏᴍ ᴘᴇʀꜱᴏɴᴀʟ ᴘʀᴏᴊᴇᴄᴛꜱ ᴀɴᴅ ꜱᴋɪʟʟꜱ.   ᴛʜᴇ ꜱᴇᴄᴛɪᴏɴ ꜰᴇᴀᴛᴜʀᴇꜱ ᴀ ᴄʟᴇᴀɴ, ꜱɪɴɢʟᴇ-ᴄᴀʀᴅ ᴛɪᴍᴇʟɪɴᴇ ᴇɴᴛʀʏ ꜱᴘᴀɴɴɪɴɢ 2025 – ᴘʀᴇꜱᴇɴᴛ ᴡɪᴛʜ ᴀ ᴄᴜʀʀᴇɴᴛʟʏ ꜱᴛᴜᴅʏɪɴɢ ꜱᴛᴀᴛᴜꜱ ɪɴᴅɪᴄᴀᴛᴏʀ. ɪᴛ ʜɪɢʜʟɪɢʜᴛꜱ ᴛʜᴇ ʙᴀᴄʜᴇʟᴏʀ ᴏꜰ ᴛᴇᴄʜɴᴏʟᴏɢʏ ɪɴ ᴄᴏᴍᴘᴜᴛᴇʀ ꜱᴄɪᴇɴᴄᴇ & ᴇɴɢɪɴᴇᴇʀɪɴɢ, ᴇᴍᴘʜᴀꜱɪᴢɪɴɢ ᴀ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ꜱᴛᴜᴅᴇɴᴛ'ꜱ ɢʀᴏᴡɪɴɢ ꜱᴘᴇᴄɪᴀʟɪᴢᴀᴛɪᴏɴ ɪɴᴛᴇʀᴇꜱᴛ ɪɴ ᴀʀᴛɪꜰɪᴄɪᴀʟ ɪɴᴛᴇʟʟɪɢᴇɴᴄᴇ ᴀɴᴅ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ.</h6>
 
-| Element | Details | Visual & UX Role |
+| <sub>**Element**</sub> | <sub>**Details**</sub> | <sub>**Visual & UX Role**</sub> |
 | :--- | :--- | :--- |
-| **Section Badge** | `Education` pill with graduation cap icon | Clearly separates academic credentials from projects and skills |
-| **Headline** | *"Starting with curiosity. Growing with consistency."* | Uses a purple-to-coral gradient accent to match the light-theme sections above |
-| **Program Badge** | Rounded square `CSE` gradient icon | Acts as a compact visual identifier for your department |
-| **Degree Card** | **Bachelor of Technology** — Computer Science & Engineering (`2025 — Present`) | Highlights your specialization interest in Artificial Intelligence and Machine Learning |
-| **Status Pill** | `Currently studying` soft lavender badge | Gives recruiters and collaborators immediate context on your timeline |
+| <sub>**Section Badge**</sub> | <sub>`Education` pill with graduation cap icon</sub> | <sub>Clearly separates academic credentials from projects and skills</sub> |
+| <sub>**Headline**</sub> | <sub>*"Starting with curiosity. Growing with consistency."*</sub> | <sub>Uses a purple-to-coral gradient accent to match the light-theme sections above</sub> |
+| <sub>**Program Badge**</sub> | <sub>Rounded square `CSE` gradient icon</sub> | <sub>Acts as a compact visual identifier for your department</sub> |
+| <sub>**Degree Card**</sub> | <sub>**Bachelor of Technology** — Computer Science & Engineering (`2025 — Present`)</sub> | <sub>Highlights your specialization interest in Artificial Intelligence and Machine Learning</sub> |
+| <sub>**Status Pill**</sub> | <sub>`Currently studying` soft lavender badge</sub> | <sub>Gives recruiters and collaborators immediate context on your timeline</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
@@ -247,14 +247,14 @@
 02 — ᴀʀᴇᴀꜱ ᴇxᴘʟᴏʀɪɴɢ: ᴍᴀᴘꜱ ᴅɪʀᴇᴄᴛʟʏ ᴛᴏ ᴛʜᴇ ᴄᴏʀᴇ ꜰᴏᴄᴜꜱ ᴘɪʟʟᴀʀꜱ ᴏꜰ ᴘʏᴛʜᴏɴ, ᴀɪ & ᴍʟ, ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ, ᴀɴᴅ ᴘʀᴏʙʟᴇᴍ ꜱᴏʟᴠɪɴɢ.∞ — ᴛʜɪɴɢꜱ ᴛᴏ ʟᴇᴀʀɴ: ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴀ ᴍɪɴᴅꜱᴇᴛ ᴏꜰ ʟɪꜰᴇʟᴏɴɢ ᴄᴜʀɪᴏꜱɪᴛʏ ᴏᴠᴇʀ ꜱᴛᴀᴛɪᴄ ᴄʀᴇᴅᴇɴᴛɪᴀʟꜱ.
 </h6>
 
-| Element | Content / Metric | Visual & UX Role |
+| <sub>**Element**</sub> | <sub>**Content / Metric**</sub> | <sub>**Visual & UX Role**</sub> |
 | :--- | :--- | :--- |
-| **Section Badge** | `+ Where I am now` | Grounds the closing statement in your current stage |
-| **Headline & Copy** | *"From learning concepts to building confidence."* + growth-focused subcopy | Sets realistic expectations while signaling momentum |
-| **Primary CTA** | `CONNECT WITH ME!` pill button with emblem & gradient glow | Gives visitors a clear conversion action at the end of the story |
-| **Metric Card 1** | `01` — *Year of CSE* | Anchors your first-year standing at CEMK (MAKAUT) |
-| **Metric Card 2** | `04+` — *Areas exploring* | Maps directly to Python, AI & ML, Web Dev, and Problem Solving |
-| **Metric Card 3** | `∞` — *Things to learn* | Reinforces long-term curiosity over static credentials |
+| <sub>**Section Badge**</sub> | <sub>`+ Where I am now`</sub> | <sub>Grounds the closing statement in your current stage</sub> |
+| <sub>**Headline & Copy**</sub> | <sub>*"From learning concepts to building confidence."* + growth-focused subcopy</sub> | <sub>Sets realistic expectations while signaling momentum</sub> |
+| <sub>**Primary CTA**</sub> | <sub>`CONNECT WITH ME!` pill button with emblem & gradient glow</sub> | <sub>Gives visitors a clear conversion action at the end of the story</sub> |
+| <sub>**Metric Card 1**</sub> | <sub>`01` — *Year of CSE*</sub> | <sub>Anchors your first-year standing at CEMK (MAKAUT)</sub> |
+| <sub>**Metric Card 2**</sub> | <sub>`04+` — *Areas exploring*</sub> | <sub>Maps directly to Python, AI & ML, Web Dev, and Problem Solving</sub> |
+| <sub>**Metric Card 3**</sub> | <sub>`∞` — *Things to learn*</sub> | <sub>Reinforces long-term curiosity over static credentials</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
@@ -287,13 +287,13 @@ If that's the last screenshot, let me know and I can stitch all seven sections i
 ​<h6>​🇫​​🇷​​🇦​​🇲​​🇪​​🇩​ ​🇧​​🇾​ ​🇦​ ​🇨​​🇺​​🇷​​🇻​​🇪​​🇩​ ​🇻​​🇮​​🇴​​🇱​​🇪​​🇹​ ​🇭​​🇴​​🇷​​🇮​​🇿​​🇴​​🇳​ ​🇬​​🇱​​🇴​​🇼​ ​🇦​​🇨​​🇷​​🇴​​🇸​​🇸​ ​🇹​​🇭​​🇪​ ​🇹​​🇴​​🇵​ ​🇴​​🇫​ ​🇦​ ​🇩​​🇦​​🇷​​🇰​ ​🇨​​🇦​​🇳​​🇻​​🇦​​🇸​, ​🇹​​🇭​​🇮​​🇸​ ​🇨​​🇱​​🇴​​🇸​​🇮​​🇳​​🇬​ ​🇧​​🇦​​🇳​​🇩​ ​🇧​​🇷​​🇮​​🇳​​🇬​​🇸​ ​🇹​​🇭​​🇪​ ​🇵​​🇴​​🇷​​🇹​​🇫​​🇴​​🇱​​🇮​​🇴​ ​🇹​​🇴​ ​🇦​ ​🇩​​🇪​​🇨​​🇮​​🇸​​🇮​​🇻​​🇪​, ​🇮​​🇳​​🇻​​🇮​​🇹​​🇮​​🇳​​🇬​ ​🇫​​🇮​​🇳​​🇮​​🇸​​🇭​. ​🇮​​🇳​​🇹​​🇷​​🇴​​🇩​​🇺​​🇨​​🇪​​🇩​ ​🇧​​🇾​ ​🇦​ ​🇼​​🇭​​🇦​​🇹​ ​🇹​​🇴​ ​🇪​​🇽​​🇵​​🇪​​🇨​​🇹​ ​🇧​​🇦​​🇩​​🇬​​🇪​ ​🇹​​🇭​​🇦​​🇹​ ​🇸​​🇮​​🇬​​🇳​​🇦​​🇱​​🇸​ ​🇨​​🇴​​🇱​​🇱​​🇦​​🇧​​🇴​​🇷​​🇦​​🇹​​🇮​​🇴​​🇳​ ​🇷​​🇪​​🇦​​🇩​​🇮​​🇳​​🇪​​🇸​​🇸​ ​🇦​​🇳​​🇩​ ​🇨​​🇱​​🇪​​🇦​​🇷​ ​🇳​​🇪​​🇽​​🇹​ ​🇸​​🇹​​🇪​​🇵​​🇸​, ​🇹​​🇭​​🇪​ ​🇸​​🇪​​🇨​​🇹​​🇮​​🇴​​🇳​ ​🇵​​🇦​​🇮​​🇷​​🇸​ ​🇹​​🇭​​🇪​ ​🇭​​🇪​​🇦​​🇩​​🇱​​🇮​​🇳​​🇪​ ❝​🇱​​🇪​​🇹​❜​🇸​ ​🇧​​🇺​​🇮​​🇱​​🇩​ ​🇸​​🇴​​🇲​​🇪​​🇹​​🇭​​🇮​​🇳​​🇬​ ​🇲​​🇪​​🇦​​🇳​​🇮​​🇳​​🇬​​🇫​​🇺​​🇱​.❝ ​🇼​​🇮​​🇹​​🇭​ ​🇦​ ​🇨​​🇴​​🇳​​🇨​​🇮​​🇸​​🇪​ ​🇸​​🇺​​🇲​​🇲​​🇦​​🇷​​🇾​ ​🇭​​🇮​​🇬​​🇭​​🇱​​🇮​​🇬​​🇭​​🇹​​🇮​​🇳​​🇬​ ​🇵​​🇾​​🇹​​🇭​​🇴​​🇳​, ​🇦​​🇮​, ​🇲​​🇱​, ​🇦​​🇳​​🇩​ ​🇨​​🇷​​🇪​​🇦​​🇹​​🇮​​🇻​​🇪​ ​🇹​​🇪​​🇨​​🇭​ ​🇬​​🇷​​🇴​​🇼​​🇹​​🇭​.   ​🇹​​🇴​ ​🇲​​🇦​​🇰​​🇪​ ​🇷​​🇪​​🇦​​🇨​​🇭​​🇮​​🇳​​🇬​ ​🇴​​🇺​​🇹​ ​🇪​​🇫​​🇫​​🇴​​🇷​​🇹​​🇱​​🇪​​🇸​​🇸​, ​🇹​​🇭​​🇷​​🇪​​🇪​ ​🇭​​🇮​​🇬​​🇭​-​🇨​​🇴​​🇳​​🇹​​🇷​​🇦​​🇸​​🇹​ ​🇵​​🇮​​🇱​​🇱​ ​🇧​​🇺​​🇹​​🇹​​🇴​​🇳​​🇸​ ​🇸​​🇮​​🇹​ ​🇵​​🇷​​🇴​​🇲​​🇮​​🇳​​🇪​​🇳​​🇹​​🇱​​🇾​ ​🇮​​🇳​ ​🇹​​🇭​​🇪​ ​🇨​​🇱​​🇴​​🇸​​🇮​​🇳​​🇬​ ​🇧​​🇦​​🇳​​🇩​⦂​🇪​​🇲​​🇦​​🇮​​🇱​ ​🇲​​🇪​⦂ ​🇦​ ​🇩​​🇮​​🇷​​🇪​​🇨​​🇹​ ​🇲​​🇦​​🇮​​🇱​​🇹​​🇴​⦂ ​🇹​​🇷​​🇮​​🇬​​🇬​​🇪​​🇷​ ​🇧​​🇺​​🇮​​🇱​​🇹​ ​🇫​​🇴​​🇷​ ​🇴​​🇵​​🇵​​🇴​​🇷​​🇹​​🇺​​🇳​​🇮​​🇹​​🇮​​🇪​​🇸​, ​🇨​​🇴​​🇱​​🇱​​🇦​​🇧​​🇴​​🇷​​🇦​​🇹​​🇮​​🇴​​🇳​​🇸​, ​🇦​​🇳​​🇩​ ​🇬​​🇪​​🇳​​🇪​​🇷​​🇦​​🇱​ ​🇮​​🇳​​🇶​​🇺​​🇮​​🇷​​🇮​​🇪​​🇸​.​🇱​​🇮​​🇳​​🇰​​🇪​​🇩​​🇮​​🇳​⦂ ​🇨​​🇴​​🇳​​🇳​​🇪​​🇨​​🇹​​🇸​ ​🇻​​🇮​​🇸​​🇮​​🇹​​🇴​​🇷​​🇸​ ​🇩​​🇮​​🇷​​🇪​​🇨​​🇹​​🇱​​🇾​ ​🇹​​🇴​ ​🇸​​🇺​​🇲​​🇮​​🇹​❜​🇸​ ​🇦​​🇨​​🇦​​🇩​​🇪​​🇲​​🇮​​🇨​ ​🇦​​🇳​​🇩​ ​🇮​​🇳​​🇹​​🇪​​🇷​​🇳​​🇸​​🇭​​🇮​​🇵​ ​🇵​​🇷​​🇴​​🇫​​🇮​​🇱​​🇪​.​🇬​​🇮​​🇹​​🇭​​🇺​​🇧​⦂ ​🇷​​🇴​​🇺​​🇹​​🇪​​🇸​ ​🇸​​🇹​​🇷​​🇦​​🇮​​🇬​​🇭​​🇹​ ​🇹​​🇴​ ​🇭​​🇮​​🇸​ ​🇨​​🇴​​🇩​​🇪​ ​🇷​​🇪​​🇵​​🇴​​🇸​​🇮​​🇹​​🇴​​🇷​​🇮​​🇪​​🇸​ ​🇺​​🇳​​🇩​​🇪​​🇷​ ​🇨​​🇴​​🇩​​🇪​-​🇽​-​🇵​​🇱​​🇺​​🇸​.
 </h6>
 
-| Action / Element | Label | Visual & UX Role |
+| <sub>**Action / Element**</sub> | <sub>**Label**</sub> | <sub>**Visual & UX Role**</sub> |
 | :--- | :--- | :--- |
-| **Section Badge** | `What to expect` | Signals collaboration readiness and next steps |
-| **Headline & Subcopy** | *"Let's build something meaningful."* + Python, AI, ML, and creative tech summary | Reinforces steady, project-by-project growth |
-| **Primary Contact CTA** | `Email Me` | Direct `mailto:` trigger for opportunities and inquiries |
-| **Social Proof CTA 1** | `LinkedIn` | Connects visitors to your academic and internship profile |
-| **Repository CTA 2** | `GitHub` | Routes straight to your code under `CODE-X-Plus` |
+| <sub>**Section Badge**</sub> | <sub>`What to expect`</sub> | <sub>Signals collaboration readiness and next steps</sub> |
+| <sub>**Headline & Subcopy**</sub> | <sub>*"Let's build something meaningful."* + Python, AI, ML, and creative tech summary</sub> | <sub>Reinforces steady, project-by-project growth</sub> |
+| <sub>**Primary Contact CTA**</sub> | <sub>`Email Me`</sub> | <sub>Direct `mailto:` trigger for opportunities and inquiries</sub> |
+| <sub>**Social Proof CTA 1**</sub> | <sub>`LinkedIn`</sub> | <sub>Connects visitors to your academic and internship profile</sub> |
+| <sub>**Repository CTA 2**</sub> | <sub>`GitHub`</sub> | <sub>Routes straight to your code under `CODE-X-Plus`</sub> |
 
 ### 📛 QUICK DESIGN AND POLISH NOTES TO ELEVATE THE FINAL BUILD
 <details>
