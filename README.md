@@ -11,15 +11,15 @@
 
 ---
 
-## ʜᴇʀᴏ ᴀɴᴅ ɴᴇᴠɪɢᴀᴛɪɪᴏɴ ʜɪɢʜʟɪɢʜᴛ​
-
-| Section / Element | What It Does | Visual & UX Role |
+## ʜᴇʀᴏ ᴀɴᴅ ɴᴇᴠɪɢᴀᴛɪɪᴏɴ ʜɪɢʜʟɪɢʜᴛ
+​
+| <sub>**Section / Element**</sub> | <sub>**What It Does**</sub> | <sub>**Visual & UX Role**</sub> |
 | :--- | :--- | :--- |
-| **Floating Pill Navbar** | Quick jumps to `ABOUT`, `SKILLS`, `PROJECTS`, `LEARNING`, plus a gradient `LET'S TALK` CTA | Keeps primary navigation high-contrast against the dark canvas |
-| **Domain Badge** | Highlights `CSE • AI & ML` directly above the headline | Immediately anchors academic focus for recruiters and collaborators |
-| **Hero Headline** | *"Turning curiosity into intelligent ideas."* with a blue-to-violet gradient accent | Establishes an ambitious, engineering-first identity |
-| **Subheadline** | Summarizes Python, ML, intelligent systems, and curiosity-first problem-solving | Sets clear expectations before scrolling |
-| **Action Row** | Primary `EXPLORE MY WORKS!` button and secondary `Let's connect` action | Separates portfolio browsing from direct outreach |
+| <sub>**Floating Pill Navbar**</sub> | <sub>Quick jumps to `ABOUT` · `SKILLS` · `PROJECTS` · `LEARNING` + `LET'S TALK` CTA</sub> | <sub>High-contrast primary navigation on dark canvas</sub> |
+| <sub>**Domain Badge**</sub> | <sub>Highlights `CSE • AI & ML` directly above the headline</sub> | <sub>Immediately anchors academic focus for recruiters & collaborators</sub> |
+| <sub>**Hero Headline**</sub> | <sub>*"Turning curiosity into intelligent ideas."* (blue-to-violet gradient)</sub> | <sub>Establishes an ambitious, engineering-first identity</sub> |
+| <sub>**Subheadline**</sub> | <sub>Python, ML, intelligent systems & curiosity-first problem-solving</sub> | <sub>Sets clear expectations before scrolling</sub> |
+| <sub>**Action Row**</sub> | <sub>Primary `EXPLORE MY WORKS!` + secondary `Let's connect`</sub> | <sub>Separates portfolio browsing from direct outreach</sub> |
 
 ---
 
