@@ -5,9 +5,9 @@
 ---
 # ❯❯❯❯ CSE (AI & ML)
 
-ᴛʜɪꜱ ᴅᴀʀᴋ-ᴛʜᴇᴍᴇᴅ ᴘᴇʀꜱᴏɴᴀʟ ᴘᴏʀᴛꜰᴏʟɪᴏ ᴡᴇʙꜱɪᴛᴇ ɪꜱ ʙᴜɪʟᴛ ꜰᴏʀ ꜱᴜᴍɪᴛ ᴍɪᴅʏᴀ, ᴀ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ʙ.ᴛᴇᴄʜ ᴄᴏᴍᴘᴜᴛᴇʀ ꜱᴄɪᴇɴᴄᴇ ᴀɴᴅ ᴇɴɢɪɴᴇᴇʀɪɴɢ (ᴀɪ & ᴍʟ) ꜱᴛᴜᴅᴇɴᴛ ᴀᴛ ᴛʜᴇ ᴄᴏʟʟᴇɢᴇ ᴏꜰ ᴇɴɢɪɴᴇᴇʀɪɴɢ ᴀɴᴅ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ, ᴋᴏʟᴀɢʜᴀᴛ (ᴄᴇᴍᴋ), ꜰᴏʟʟᴏᴡɪɴɢ ᴛʜᴇ ᴍᴀᴋᴀᴜᴛ ᴄᴜʀʀɪᴄᴜʟᴜᴍ. ᴅᴇꜱɪɢɴᴇᴅ ᴛᴏ ᴍᴀᴋᴇ ᴀ ꜱᴛʀᴏɴɢ ꜰɪʀꜱᴛ ɪᴍᴘʀᴇꜱꜱɪᴏɴ, ᴛʜᴇ ʟᴀɴᴅɪɴɢ ᴇxᴘᴇʀɪᴇɴᴄᴇ ᴘᴀɪʀꜱ ᴀ ꜱʟᴇᴇᴋ, ᴠɪᴏʟᴇᴛ-ɢʟᴏᴡ ʜᴇʀᴏ ʙᴀᴄᴋᴅʀᴏᴘ ᴡɪᴛʜ ᴀ ꜰᴏᴄᴜꜱᴇᴅ ɴᴀʀʀᴀᴛɪᴠᴇ ᴄᴇɴᴛᴇʀᴇᴅ ᴏɴ ᴘʏᴛʜᴏɴ, ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ, ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ, ᴀɴᴅ ᴄʀᴇᴀᴛɪᴠᴇ ᴘʀᴏʙʟᴇᴍ-ꜱᴏʟᴠɪɴɢ.
+<h6>ᴛʜɪꜱ ᴅᴀʀᴋ-ᴛʜᴇᴍᴇᴅ ᴘᴇʀꜱᴏɴᴀʟ ᴘᴏʀᴛꜰᴏʟɪᴏ ᴡᴇʙꜱɪᴛᴇ ɪꜱ ʙᴜɪʟᴛ ꜰᴏʀ ꜱᴜᴍɪᴛ ᴍɪᴅʏᴀ, ᴀ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ʙ.ᴛᴇᴄʜ ᴄᴏᴍᴘᴜᴛᴇʀ ꜱᴄɪᴇɴᴄᴇ ᴀɴᴅ ᴇɴɢɪɴᴇᴇʀɪɴɢ (ᴀɪ & ᴍʟ) ꜱᴛᴜᴅᴇɴᴛ ᴀᴛ ᴛʜᴇ ᴄᴏʟʟᴇɢᴇ ᴏꜰ ᴇɴɢɪɴᴇᴇʀɪɴɢ ᴀɴᴅ ᴍᴀɴᴀɢᴇᴍᴇɴᴛ, ᴋᴏʟᴀɢʜᴀᴛ (ᴄᴇᴍᴋ), ꜰᴏʟʟᴏᴡɪɴɢ ᴛʜᴇ ᴍᴀᴋᴀᴜᴛ ᴄᴜʀʀɪᴄᴜʟᴜᴍ. ᴅᴇꜱɪɢɴᴇᴅ ᴛᴏ ᴍᴀᴋᴇ ᴀ ꜱᴛʀᴏɴɢ ꜰɪʀꜱᴛ ɪᴍᴘʀᴇꜱꜱɪᴏɴ, ᴛʜᴇ ʟᴀɴᴅɪɴɢ ᴇxᴘᴇʀɪᴇɴᴄᴇ ᴘᴀɪʀꜱ ᴀ ꜱʟᴇᴇᴋ, ᴠɪᴏʟᴇᴛ-ɢʟᴏᴡ ʜᴇʀᴏ ʙᴀᴄᴋᴅʀᴏᴘ ᴡɪᴛʜ ᴀ ꜰᴏᴄᴜꜱᴇᴅ ɴᴀʀʀᴀᴛɪᴠᴇ ᴄᴇɴᴛᴇʀᴇᴅ ᴏɴ ᴘʏᴛʜᴏɴ, ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ, ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ, ᴀɴᴅ ᴄʀᴇᴀᴛɪᴠᴇ ᴘʀᴏʙʟᴇᴍ-ꜱᴏʟᴠɪɴɢ.
 
-ᴀɴᴄʜᴏʀɪɴɢ ᴛʜᴇ ᴛᴏᴘ ᴏꜰ ᴛʜᴇ ɪɴᴛᴇʀꜰᴀᴄᴇ ɪꜱ ᴀ ꜰʟᴏᴀᴛɪɴɢ ᴘɪʟʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ʙᴀʀ ᴛʜᴀᴛ ᴍᴀɪɴᴛᴀɪɴꜱ ʜɪɢʜ ᴄᴏɴᴛʀᴀꜱᴛ ᴀɢᴀɪɴꜱᴛ ᴛʜᴇ ᴅᴀʀᴋ ᴄᴀɴᴠᴀꜱ, ᴇɴꜱᴜʀɪɴɢ ᴇꜰꜰᴏʀᴛʟᴇꜱꜱ ʀᴇᴀᴅᴀʙɪʟɪᴛʏ ᴀɴᴅ ɴᴀᴠɪɢᴀᴛɪᴏɴ. ɪᴛ ᴘʀᴏᴠɪᴅᴇꜱ Qᴜɪᴄᴋ-ᴊᴜᴍᴘ ʟɪɴᴋꜱ ᴛᴏ ᴀʙᴏᴜᴛ, ꜱᴋɪʟʟꜱ, ᴘʀᴏᴊᴇᴄᴛꜱ, ᴀɴᴅ ʟᴇᴀʀɴɪɴɢ, ᴀʟᴏɴɢꜱɪᴅᴇ ᴀ ᴠɪʙʀᴀɴᴛ ɢʀᴀᴅɪᴇɴᴛ ʟᴇᴛ'ꜱ ᴛᴀʟᴋ ᴄᴀʟʟ-ᴛᴏ-ᴀᴄᴛɪᴏɴ ʙᴜᴛᴛᴏɴ. ᴅɪʀᴇᴄᴛʟʏ ᴡɪᴛʜɪɴ ᴛʜᴇ ʜᴇʀᴏ ꜰᴏᴄᴀʟ ᴀʀᴇᴀ, ᴘʀᴏᴍɪɴᴇɴᴛ ᴀᴄᴛɪᴏɴ ᴛʀɪɢɢᴇʀꜱ ʟɪᴋᴇ ᴇxᴘʟᴏʀᴇ ᴍʏ ᴡᴏʀᴋꜱ! ᴀɴᴅ ʟᴇᴛ'ꜱ ᴄᴏɴɴᴇᴄᴛ ɪɴᴠɪᴛᴇ ᴠɪꜱɪᴛᴏʀꜱ ᴛᴏ ɪᴍᴍᴇᴅɪᴀᴛᴇʟʏ ᴅɪᴠᴇ ɪɴᴛᴏ ᴛʜᴇ ᴘᴏʀᴛꜰᴏʟɪᴏ ᴏʀ ʀᴇᴀᴄʜ ᴏᴜᴛ.
+ᴀɴᴄʜᴏʀɪɴɢ ᴛʜᴇ ᴛᴏᴘ ᴏꜰ ᴛʜᴇ ɪɴᴛᴇʀꜰᴀᴄᴇ ɪꜱ ᴀ ꜰʟᴏᴀᴛɪɴɢ ᴘɪʟʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ʙᴀʀ ᴛʜᴀᴛ ᴍᴀɪɴᴛᴀɪɴꜱ ʜɪɢʜ ᴄᴏɴᴛʀᴀꜱᴛ ᴀɢᴀɪɴꜱᴛ ᴛʜᴇ ᴅᴀʀᴋ ᴄᴀɴᴠᴀꜱ, ᴇɴꜱᴜʀɪɴɢ ᴇꜰꜰᴏʀᴛʟᴇꜱꜱ ʀᴇᴀᴅᴀʙɪʟɪᴛʏ ᴀɴᴅ ɴᴀᴠɪɢᴀᴛɪᴏɴ. ɪᴛ ᴘʀᴏᴠɪᴅᴇꜱ Qᴜɪᴄᴋ-ᴊᴜᴍᴘ ʟɪɴᴋꜱ ᴛᴏ ᴀʙᴏᴜᴛ, ꜱᴋɪʟʟꜱ, ᴘʀᴏᴊᴇᴄᴛꜱ, ᴀɴᴅ ʟᴇᴀʀɴɪɴɢ, ᴀʟᴏɴɢꜱɪᴅᴇ ᴀ ᴠɪʙʀᴀɴᴛ ɢʀᴀᴅɪᴇɴᴛ ʟᴇᴛ'ꜱ ᴛᴀʟᴋ ᴄᴀʟʟ-ᴛᴏ-ᴀᴄᴛɪᴏɴ ʙᴜᴛᴛᴏɴ. ᴅɪʀᴇᴄᴛʟʏ ᴡɪᴛʜɪɴ ᴛʜᴇ ʜᴇʀᴏ ꜰᴏᴄᴀʟ ᴀʀᴇᴀ, ᴘʀᴏᴍɪɴᴇɴᴛ ᴀᴄᴛɪᴏɴ ᴛʀɪɢɢᴇʀꜱ ʟɪᴋᴇ ᴇxᴘʟᴏʀᴇ ᴍʏ ᴡᴏʀᴋꜱ! ᴀɴᴅ ʟᴇᴛ'ꜱ ᴄᴏɴɴᴇᴄᴛ ɪɴᴠɪᴛᴇ ᴠɪꜱɪᴛᴏʀꜱ ᴛᴏ ɪᴍᴍᴇᴅɪᴀᴛᴇʟʏ ᴅɪᴠᴇ ɪɴᴛᴏ ᴛʜᴇ ᴘᴏʀᴛꜰᴏʟɪᴏ ᴏʀ ʀᴇᴀᴄʜ ᴏᴜᴛ.</h6>
 
 ---
 
@@ -26,25 +26,25 @@
 ## ❯❯❯❯ ʀᴇᴘᴏꜱɪᴛᴏʀʏ ꜱᴛʀᴜᴄᴛᴜʀᴇ
 
 <details>
-  <summary><strong>🌀Asset organization</strong></summary>
+  <summary><strong>🌀 Organize and structure your assets</strong></summary>
   <h6> ꜱᴛᴏʀᴇ ᴛʜᴇ ʜᴇʀᴏ ᴄᴀᴘᴛᴜʀᴇ ᴀꜱ `ᴀꜱꜱᴇᴛꜱ/ʜᴇʀᴏ-ᴘʀᴇᴠɪᴇᴡ.ᴘɴɢ` (ᴏʀ `ᴅᴏᴄꜱ/ꜱᴄʀᴇᴇɴꜱʜᴏᴛ.ᴘɴɢ`) ᴀɴᴅ ᴇᴍʙᴇᴅ ɪᴛ ᴀᴛ ᴛʜᴇ ᴛᴏᴘ ᴏꜰ `ʀᴇᴀᴅᴍᴇ.ᴍᴅ` ᴡɪᴛʜ ʀᴇʟᴀᴛɪᴠᴇ ᴘᴀᴛʜꜱ.
   </h6>
 </details> 
 
 <details>
-  <summary><strong>🌀Copy & UI polish</strong></summary>
+  <summary><strong>🌀 Refine the copy and polish the UI</strong></summary>
   <h6> ꜰɪx ᴛʜᴇ ᴍɪɴᴏʀ ʜᴇʀᴏ ᴄᴛᴀ ᴛʏᴘᴏ (`ꜰxᴘʟᴏʀꜰ ᴍʏ ᴡᴏʀᴋꜱ!` → `ᴇxᴘʟᴏʀᴇ ᴍʏ ᴡᴏʀᴋꜱ!`) ᴀɴᴅ ᴛɪɢʜᴛᴇɴ ᴄᴏɴᴛʀᴀꜱᴛ ᴏᴠᴇʀ ᴛʜᴇ ʙʀɪɢʜᴛ ʟᴏᴡᴇʀ ᴇᴅɢᴇ ᴏꜰ *"ɪɴᴛᴇʟʟɪɢᴇɴᴛ ɪᴅᴇᴀꜱ."* ꜱᴏ ʟᴇɢɪʙɪʟɪᴛʏ ꜱᴛᴀʏꜱ ᴄʀɪꜱᴘ ᴏɴ ᴀʟʟ ᴅɪꜱᴘʟᴀʏꜱ.
     </h6>
 </details> 
  
 <details>
-  <summary><strong>🌀Sections to document</strong></summary>
+  <summary><strong>🌀 Document all key sections clearly</strong></summary>
   <h6>Add short anchors or cards for coursework milestones (C programming, Engineering Mathematics, Physics, Graphics) and GitHub projects (`CODE-X-Plus`).
   </h6>
   </details> 
   
 <details>
-  <summary><strong>🌀Quick setup block</strong></summary>
+  <summary><strong>🌀 Add a quick setup guide to get started</strong></summary>
   <h6>Include local preview commands, deployment target (e.g., GitHub Pages), and a contact link once live.
     </h6>
 </details>
@@ -60,10 +60,11 @@
 ---
 ## ❯❯❯❯ ʟᴇᴀʀɴɪɴɢ ɪɴ ᴘᴜʙʟɪᴄ — ꜰᴏᴜɴᴅᴀᴛɪᴏɴ ꜱᴇᴄᴛɪᴏɴ
 
-​ᴛʀᴀɴꜱɪᴛɪᴏɴɪɴɢ ꜱᴍᴏᴏᴛʜʟʏ ꜰʀᴏᴍ ᴛʜᴇ ᴅᴀʀᴋ, ᴠɪᴏʟᴇᴛ-ʟɪᴛ ʜᴇʀᴏ ɪɴᴛᴏ ᴀ ᴄʟᴇᴀɴ, ʙʀɪɢʜᴛ ʟɪɢʜᴛ ꜱᴜʀꜰᴀᴄᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ɪɴᴛʀᴏᴅᴜᴄᴇꜱ ᴛʜᴇ ᴄᴏʀᴇ ᴘʜɪʟᴏꜱᴏᴘʜʏ ʙᴇʜɪɴᴅ ᴀ ꜰɪʀꜱᴛ ʏᴇᴀʀ ɪɴ ᴄꜱᴇ (ᴀɪ & ᴍʟ): ᴛᴜʀɴɪɴɢ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴄᴏᴜʀꜱᴇᴡᴏʀᴋ ɪɴᴛᴏ ʟᴀꜱᴛɪɴɢ ᴛᴇᴄʜɴɪᴄᴀʟ ᴍᴏᴍᴇɴᴛᴜᴍ. ʀᴀᴛʜᴇʀ ᴛʜᴀɴ ᴘʀᴇꜱᴇɴᴛɪɴɢ ᴀ ꜰɪɴɪꜱʜᴇᴅ ᴘʀᴏᴅᴜᴄᴛ, ᴛʜᴇ ʟᴀʏᴏᴜᴛ ᴇᴍᴘʜᴀꜱɪᴢᴇꜱ ᴛʀᴀɴꜱᴘᴀʀᴇɴᴄʏ ᴀɴᴅ ꜱᴛᴇᴀᴅʏ, ɪɴᴛᴇɴᴛɪᴏɴᴀʟ ɢʀᴏᴡᴛʜ ᴀᴄʀᴏꜱꜱ ᴛʜʀᴇᴇ ᴅɪꜱᴛɪɴᴄᴛ ᴘɪʟʟᴀʀꜱ:   
+​<h6>ᴛʀᴀɴꜱɪᴛɪᴏɴɪɴɢ ꜱᴍᴏᴏᴛʜʟʏ ꜰʀᴏᴍ ᴛʜᴇ ᴅᴀʀᴋ, ᴠɪᴏʟᴇᴛ-ʟɪᴛ ʜᴇʀᴏ ɪɴᴛᴏ ᴀ ᴄʟᴇᴀɴ, ʙʀɪɢʜᴛ ʟɪɢʜᴛ ꜱᴜʀꜰᴀᴄᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ɪɴᴛʀᴏᴅᴜᴄᴇꜱ ᴛʜᴇ ᴄᴏʀᴇ ᴘʜɪʟᴏꜱᴏᴘʜʏ ʙᴇʜɪɴᴅ ᴀ ꜰɪʀꜱᴛ ʏᴇᴀʀ ɪɴ ᴄꜱᴇ (ᴀɪ & ᴍʟ): ᴛᴜʀɴɪɴɢ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴄᴏᴜʀꜱᴇᴡᴏʀᴋ ɪɴᴛᴏ ʟᴀꜱᴛɪɴɢ ᴛᴇᴄʜɴɪᴄᴀʟ ᴍᴏᴍᴇɴᴛᴜᴍ. ʀᴀᴛʜᴇʀ ᴛʜᴀɴ ᴘʀᴇꜱᴇɴᴛɪɴɢ ᴀ ꜰɪɴɪꜱʜᴇᴅ ᴘʀᴏᴅᴜᴄᴛ, ᴛʜᴇ ʟᴀʏᴏᴜᴛ ᴇᴍᴘʜᴀꜱɪᴢᴇꜱ ᴛʀᴀɴꜱᴘᴀʀᴇɴᴄʏ ᴀɴᴅ ꜱᴛᴇᴀᴅʏ, ɪɴᴛᴇɴᴛɪᴏɴᴀʟ ɢʀᴏᴡᴛʜ ᴀᴄʀᴏꜱꜱ ᴛʜʀᴇᴇ ᴅɪꜱᴛɪɴᴄᴛ ᴘɪʟʟᴀʀꜱ:   
 01 — ʟᴇᴀʀɴ: ꜰᴏᴄᴜꜱᴇꜱ ᴏɴ ʙᴜɪʟᴅɪɴɢ ᴀ ʀᴏᴄᴋ-ꜱᴏʟɪᴅ ʙᴀꜱᴇ ɪɴ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ, ᴀʟɢᴏʀɪᴛʜᴍꜱ, ᴍᴀᴛʜᴇᴍᴀᴛɪᴄꜱ, ᴀɴᴅ ᴛʜᴇ ᴄᴏʀᴇ ᴄᴏɴᴄᴇᴘᴛꜱ ʙᴇʜɪɴᴅ ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ.
 02 — ʙᴜɪʟᴅ: ʙʀɪᴅɢᴇꜱ ᴛʜᴇ ɢᴀᴘ ʙᴇᴛᴡᴇᴇɴ ᴛʜᴇᴏʀʏ ᴀɴᴅ ᴘʀᴀᴄᴛɪᴄᴇ ʙʏ ᴛʀᴀɴꜱʟᴀᴛɪɴɢ ᴄʟᴀꜱꜱʀᴏᴏᴍ ᴋɴᴏᴡʟᴇᴅɢᴇ ɪɴᴛᴏ ꜱᴍᴀʟʟ ᴘʀᴏᴊᴇᴄᴛꜱ, ʜᴀɴᴅꜱ-ᴏɴ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ, ᴀɴᴅ ᴘʀᴀᴄᴛɪᴄᴀʟ ᴀᴘᴘʟɪᴄᴀᴛɪᴏɴꜱ.
 03 — ɪᴍᴘʀᴏᴠᴇ: ᴇᴍʙʀᴀᴄᴇꜱ ᴀɴ ɪᴛᴇʀᴀᴛɪᴠᴇ ᴍɪɴᴅꜱᴇᴛ ᴄᴇɴᴛᴇʀᴇᴅ ᴏɴ ʟᴇᴀʀɴɪɴɢ ꜰʀᴏᴍ ᴍɪꜱᴛᴀᴋᴇꜱ, ʀᴇꜰᴀᴄᴛᴏʀɪɴɢ ᴄᴏᴅᴇ ꜰᴏʀ ᴄʟᴀʀɪᴛʏ, ᴀɴᴅ ᴄᴏɴᴛɪɴᴜᴏᴜꜱʟʏ ʀᴇꜰɪɴɪɴɢ ɪᴅᴇᴀꜱ ɪɴᴛᴏ ꜱᴛʀᴏɴɢᴇʀ ꜱᴏʟᴜᴛɪᴏɴꜱ.
+</h6>
 
 
 | Pillar | Card Label | Focus Area |
@@ -74,13 +75,13 @@
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀Step numbers (`01`, `02`, `03`)</strong></summary>
+  <summary><strong>🌀 Use clear step numbers (01, 02, 03) to guide the flow</strong></summary>
   <h6>The tiny muted labels at the top-left of each white card are currently hard to read at normal viewing size—bumping their font size and giving them a soft blue-to-violet accent will tie them directly to the *"strong foundation."* gradient.
   </h6>
 </details>
 
 <details>
-  <summary><strong>🌀Card separation</strong></summary>
+  <summary><strong>🌀 Add clean separation between cards for better</strong></summary>
   <h6>Adding a subtle hairline border (`1px solid #e5e7eb`) or slightly stronger drop shadow will keep the three white cards from blending into the light background on brighter monitors.
   </h6>
 </details>
@@ -95,7 +96,7 @@
 ---
 ## ❯❯❯❯ ꜱᴋɪʟʟꜱ & ᴇxᴘʟᴏʀᴀᴛɪᴏɴ — ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ ꜱᴇᴄᴛɪᴏɴ
 
-​ᴘʀᴇꜱᴇɴᴛᴇᴅ ᴀꜱ ᴀ ꜱᴛʀᴜᴄᴛᴜʀᴇᴅ ꜰᴏᴜʀ-ᴄᴀʀᴅ ɢʀɪᴅ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅɪɴɢ "ʙᴜɪʟᴅɪɴɢ ᴛʜᴇ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ ᴛʜᴀᴛ ᴍᴀᴛᴛᴇʀ," ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ᴏꜰꜰᴇʀꜱ ᴀɴ ʜᴏɴᴇꜱᴛ, ʀᴇᴀʟ-ᴛɪᴍᴇ ꜱɴᴀᴘꜱʜᴏᴛ ᴏꜰ ꜱᴜᴍɪᴛ'ꜱ ᴄᴜʀʀᴇɴᴛ ᴛᴇᴄʜɴɪᴄᴀʟ ᴛʀᴀᴊᴇᴄᴛᴏʀʏ. ᴇᴀᴄʜ ᴄᴀʀᴅ ᴘᴀɪʀꜱ ᴄᴏɴᴄɪꜱᴇ ᴅᴇꜱᴄʀɪᴘᴛɪᴏɴꜱ ᴡɪᴛʜ ɢʀᴀᴅɪᴇɴᴛ ᴘʀᴏɢʀᴇꜱꜱ ɪɴᴅɪᴄᴀᴛᴏʀꜱ, ɪɴᴛᴇʀᴀᴄᴛɪᴠᴇ ʜᴏᴠᴇʀ ꜱᴛᴀᴛᴇꜱ, ᴀɴᴅ ᴄᴏʜᴇꜱɪᴠᴇ ᴄᴏʟᴏʀ ᴄᴏɴᴛɪɴᴜɪᴛʏ ᴛʜᴀᴛ ᴛɪᴇꜱ ᴅɪʀᴇᴄᴛʟʏ ʙᴀᴄᴋ ᴛᴏ ᴏɴɢᴏɪɴɢ ᴄᴏᴜʀꜱᴇᴡᴏʀᴋ:   ᴘʏᴛʜᴏɴ (ʟᴇᴀʀɴɪɴɢ): ᴄᴇɴᴛᴇʀᴇᴅ ᴏɴ ᴍᴀꜱᴛᴇʀɪɴɢ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ, ꜰᴜɴᴄᴛɪᴏɴꜱ, ᴅᴀᴛᴀ ꜱᴛʀᴜᴄᴛᴜʀᴇꜱ, ᴀɴᴅ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴘʀᴏʙʟᴇᴍ-ꜱᴏʟᴠɪɴɢ ᴛᴇᴄʜɴɪQᴜᴇꜱ.ᴀɪ & ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ (ᴇxᴘʟᴏʀɪɴɢ): ᴅᴇᴅɪᴄᴀᴛᴇᴅ ᴛᴏ ᴜɴᴅᴇʀꜱᴛᴀɴᴅɪɴɢ ᴄᴏʀᴇ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ ᴄᴏɴᴄᴇᴘᴛꜱ, ᴡᴏʀᴋɪɴɢ ᴡɪᴛʜ ᴅᴀᴛᴀꜱᴇᴛꜱ, ᴇxᴘʟᴏʀɪɴɢ ᴍᴏᴅᴇʟꜱ, ᴀɴᴅ ꜱᴛᴜᴅʏɪɴɢ ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ.ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ (ʙᴜɪʟᴅɪɴɢ): ꜰᴏᴄᴜꜱᴇᴅ ᴏɴ ᴄʀᴀꜰᴛɪɴɢ ᴄʟᴇᴀɴ, ʀᴇꜱᴘᴏɴꜱɪᴠᴇ ɪɴᴛᴇʀꜰᴀᴄᴇꜱ ᴜꜱɪɴɢ ʜᴛᴍʟ, ᴄꜱꜱ, ᴀɴᴅ ᴍᴏᴅᴇʀɴ ꜰʀᴏɴᴛᴇɴᴅ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴛᴇᴄʜɴɪQᴜᴇꜱ.ᴘʀᴏʙʟᴇᴍ ꜱᴏʟᴠɪɴɢ (ᴅᴇᴠᴇʟᴏᴘɪɴɢ): ꜱᴛʀᴇɴɢᴛʜᴇɴᴇᴅ ᴛʜʀᴏᴜɢʜ ʟᴏɢɪᴄᴀʟ ᴛʜɪɴᴋɪɴɢ, ꜱᴛʀᴜᴄᴛᴜʀᴇᴅ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ᴄʜᴀʟʟᴇɴɢᴇꜱ, ᴀɴᴅ ʀᴇɢᴜʟᴀʀ ᴄᴏᴅɪɴɢ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ.
+​<h6>ᴘʀᴇꜱᴇɴᴛᴇᴅ ᴀꜱ ᴀ ꜱᴛʀᴜᴄᴛᴜʀᴇᴅ ꜰᴏᴜʀ-ᴄᴀʀᴅ ɢʀɪᴅ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅɪɴɢ "ʙᴜɪʟᴅɪɴɢ ᴛʜᴇ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ ᴛʜᴀᴛ ᴍᴀᴛᴛᴇʀ," ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ᴏꜰꜰᴇʀꜱ ᴀɴ ʜᴏɴᴇꜱᴛ, ʀᴇᴀʟ-ᴛɪᴍᴇ ꜱɴᴀᴘꜱʜᴏᴛ ᴏꜰ ꜱᴜᴍɪᴛ'ꜱ ᴄᴜʀʀᴇɴᴛ ᴛᴇᴄʜɴɪᴄᴀʟ ᴛʀᴀᴊᴇᴄᴛᴏʀʏ. ᴇᴀᴄʜ ᴄᴀʀᴅ ᴘᴀɪʀꜱ ᴄᴏɴᴄɪꜱᴇ ᴅᴇꜱᴄʀɪᴘᴛɪᴏɴꜱ ᴡɪᴛʜ ɢʀᴀᴅɪᴇɴᴛ ᴘʀᴏɢʀᴇꜱꜱ ɪɴᴅɪᴄᴀᴛᴏʀꜱ, ɪɴᴛᴇʀᴀᴄᴛɪᴠᴇ ʜᴏᴠᴇʀ ꜱᴛᴀᴛᴇꜱ, ᴀɴᴅ ᴄᴏʜᴇꜱɪᴠᴇ ᴄᴏʟᴏʀ ᴄᴏɴᴛɪɴᴜɪᴛʏ ᴛʜᴀᴛ ᴛɪᴇꜱ ᴅɪʀᴇᴄᴛʟʏ ʙᴀᴄᴋ ᴛᴏ ᴏɴɢᴏɪɴɢ ᴄᴏᴜʀꜱᴇᴡᴏʀᴋ:   ᴘʏᴛʜᴏɴ (ʟᴇᴀʀɴɪɴɢ): ᴄᴇɴᴛᴇʀᴇᴅ ᴏɴ ᴍᴀꜱᴛᴇʀɪɴɢ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ꜰᴜɴᴅᴀᴍᴇɴᴛᴀʟꜱ, ꜰᴜɴᴄᴛɪᴏɴꜱ, ᴅᴀᴛᴀ ꜱᴛʀᴜᴄᴛᴜʀᴇꜱ, ᴀɴᴅ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴘʀᴏʙʟᴇᴍ-ꜱᴏʟᴠɪɴɢ ᴛᴇᴄʜɴɪQᴜᴇꜱ.ᴀɪ & ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ (ᴇxᴘʟᴏʀɪɴɢ): ᴅᴇᴅɪᴄᴀᴛᴇᴅ ᴛᴏ ᴜɴᴅᴇʀꜱᴛᴀɴᴅɪɴɢ ᴄᴏʀᴇ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ ᴄᴏɴᴄᴇᴘᴛꜱ, ᴡᴏʀᴋɪɴɢ ᴡɪᴛʜ ᴅᴀᴛᴀꜱᴇᴛꜱ, ᴇxᴘʟᴏʀɪɴɢ ᴍᴏᴅᴇʟꜱ, ᴀɴᴅ ꜱᴛᴜᴅʏɪɴɢ ɪɴᴛᴇʟʟɪɢᴇɴᴛ ꜱʏꜱᴛᴇᴍꜱ.ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ (ʙᴜɪʟᴅɪɴɢ): ꜰᴏᴄᴜꜱᴇᴅ ᴏɴ ᴄʀᴀꜰᴛɪɴɢ ᴄʟᴇᴀɴ, ʀᴇꜱᴘᴏɴꜱɪᴠᴇ ɪɴᴛᴇʀꜰᴀᴄᴇꜱ ᴜꜱɪɴɢ ʜᴛᴍʟ, ᴄꜱꜱ, ᴀɴᴅ ᴍᴏᴅᴇʀɴ ꜰʀᴏɴᴛᴇɴᴅ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴛᴇᴄʜɴɪQᴜᴇꜱ.ᴘʀᴏʙʟᴇᴍ ꜱᴏʟᴠɪɴɢ (ᴅᴇᴠᴇʟᴏᴘɪɴɢ): ꜱᴛʀᴇɴɢᴛʜᴇɴᴇᴅ ᴛʜʀᴏᴜɢʜ ʟᴏɢɪᴄᴀʟ ᴛʜɪɴᴋɪɴɢ, ꜱᴛʀᴜᴄᴛᴜʀᴇᴅ ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ᴄʜᴀʟʟᴇɴɢᴇꜱ, ᴀɴᴅ ʀᴇɢᴜʟᴀʀ ᴄᴏᴅɪɴɢ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ.</h6>
 
 | Skill Area | Stage | Current Focus |
 | :--- | :--- | :--- |
@@ -106,17 +107,17 @@
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀Interactive hover state</strong></summary>
+  <summary><strong>🌀 Add interactive hover states to give clear visual feedback</strong></summary>
   <h6>The subtle lift and tilted icon badge on the **AI & Machine Learning** card work well—just make sure the same smooth hover transition is consistent across all four cards and doesn't leave one permanently raised on mobile/touch screens.
     </h6></details>
     
 <details>
-  <summary><strong>🌀Color continuity</strong></summary> 
+  <summary><strong>🌀 Maintain color continuity across the entire interface</strong></summary> 
   <h6>The purple-to-coral gradient on *"that matter."* and the progress bars adds a nice visual shift from the blue-violet theme above; consider adding matching subtle icon hover tints or percentage/tooltips on the bars if you want extra interactivity.
     </h6></details>
     
 <details>
-  <summary><strong>🌀Coursework tie-in</strong></summary>
+  <summary><strong>🌀Tie the project directly back to your coursework</strong></summary>
   <h6>If you expand this section later, adding **C Programming** (since it's part of your first-year coursework) or a small "Tools & Tech" badge row underneath (e.g., Git, GitHub, VS Code) will round it out nicely.
     </h6></details>
 
@@ -131,7 +132,8 @@
 ## ❯❯❯❯ ᴡʜᴀᴛ ɪ'ᴍ ʙᴜɪʟᴅɪɴɢ — ᴘʀᴏᴊᴇᴄᴛꜱ ꜱᴇᴄᴛɪᴏɴ
 
 
-ᴍᴏᴠɪɴɢ ɪɴᴛᴏ ᴛʜᴇ ʜᴀɴᴅꜱ-ᴏɴ ꜱʜᴏᴡᴄᴀꜱᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ʜɪɢʜʟɪɢʜᴛꜱ ᴘʀᴀᴄᴛɪᴄᴀʟ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ ᴛʜᴀᴛ ᴛᴜʀɴ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴄᴏɴᴄᴇᴘᴛꜱ ɪɴᴛᴏ ᴡᴏʀᴋɪɴɢ ᴄᴏᴅᴇ. ᴛʜᴇ ᴘʀᴏᴊᴇᴄᴛ ɢʀɪᴅ ʙᴀʟᴀɴᴄᴇꜱ ᴀᴄᴛɪᴠᴇ ᴠɪꜱᴜᴀʟ ꜰᴏᴄᴜꜱ ᴡɪᴛʜ ᴄʟᴇᴀɴ, ꜱᴄᴀɴɴᴀʙʟᴇ ʀᴇꜱᴛɪɴɢ ᴄᴀʀᴅꜱ ᴛᴏ ɢᴜɪᴅᴇ ᴠɪꜱɪᴛᴏʀ ᴀᴛᴛᴇɴᴛɪᴏɴ ɴᴀᴛᴜʀᴀʟʟʏ:   ᴘʏᴛʜᴏɴ (ᴘʏᴛʜᴏɴ): ᴀ ᴄᴜʀᴀᴛᴇᴅ ᴄᴏʟʟᴇᴄᴛɪᴏɴ ᴏꜰ ᴘʏᴛʜᴏɴ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ, ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ᴇxᴇʀᴄɪꜱᴇꜱ, ᴀɴᴅ ꜱᴍᴀʟʟ ᴜᴛɪʟɪᴛʏ ꜱᴄʀɪᴘᴛꜱ. ᴠɪꜱᴜᴀʟʟʏ, ᴛʜɪꜱ ᴄᴀʀᴅ ꜱᴇʀᴠᴇꜱ ᴀꜱ ᴛʜᴇ ᴀᴄᴛɪᴠᴇ ꜱᴘᴏᴛʟɪɢʜᴛ—ꜰᴇᴀᴛᴜʀɪɴɢ ᴀ ɢʟᴏᴡɪɴɢ ʙᴏʀᴅᴇʀ ᴏɴ ʜᴏᴠᴇʀ, ᴀ ʀᴇᴅ ᴀᴄᴛɪᴏɴ ɪᴄᴏɴ, ᴀɴᴅ ᴀ ᴘʀᴏᴍɪɴᴇɴᴛ ɢʀᴀᴅɪᴇɴᴛ ᴇxᴘʟᴏʀᴇ ʙᴜᴛᴛᴏɴ.ᴍʟ ᴇxᴘᴇʀɪᴍᴇɴᴛ (ᴀɪ / ᴍʟ): ᴀɴ ᴇᴀʀʟʏ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ ᴇxᴘᴇʀɪᴍᴇɴᴛ ꜰᴏᴄᴜꜱᴇᴅ ᴏɴ ᴇxᴘʟᴏʀɪɴɢ ᴅᴀᴛᴀ ᴘɪᴘᴇʟɪɴᴇꜱ ᴀɴᴅ ᴜɴᴅᴇʀꜱᴛᴀɴᴅɪɴɢ ʜᴏᴡ ᴍᴏᴅᴇʟꜱ ɢᴇɴᴇʀᴀᴛᴇ ᴘʀᴇᴅɪᴄᴛɪᴏɴꜱ. ɪᴛ ɪꜱ ᴘʀᴇꜱᴇɴᴛᴇᴅ ᴀꜱ ᴀ ʀᴇꜱᴛɪɴɢ ᴅᴀʀᴋ ᴄᴀʀᴅ ᴄᴏᴍᴘʟᴇᴛᴇ ᴡɪᴛʜ ᴀ Qᴜɪᴄᴋ-ʟᴀᴜɴᴄʜ ᴀʀʀᴏᴡ.ᴘᴏʀᴛꜰᴏʟɪᴏ (ᴡᴇʙ): ᴀ ᴍᴏᴅᴇʀɴ, ʀᴇꜱᴘᴏɴꜱɪᴠᴇ ᴡᴇʙꜱɪᴛᴇ ᴇxᴘᴇʀɪᴍᴇɴᴛ ᴛʜᴀᴛ ʙʟᴇɴᴅꜱ ᴠɪꜱᴜᴀʟ ᴅᴇꜱɪɢɴ, ꜱᴍᴏᴏᴛʜ ᴀɴɪᴍᴀᴛɪᴏɴ, ᴀɴᴅ ᴄʟᴇᴀɴ ꜰʀᴏɴᴛᴇɴᴅ ᴄᴏᴅᴇ. ʟɪᴋᴇ ᴛʜᴇ ᴍʟ ᴇxᴘᴇʀɪᴍᴇɴᴛ, ɪᴛ ꜱɪᴛꜱ ᴀꜱ ᴀ ʀᴇꜱᴛɪɴɢ ᴅᴀʀᴋ ᴄᴀʀᴅ ᴡɪᴛʜ ᴀ Qᴜɪᴄᴋ-ʟᴀᴜɴᴄʜ ᴀʀʀᴏᴡ ꜰᴏʀ ꜱᴇᴀᴍʟᴇꜱꜱ ɴᴀᴠɪɢᴀᴛɪᴏɴ.
+<h6>ᴍᴏᴠɪɴɢ ɪɴᴛᴏ ᴛʜᴇ ʜᴀɴᴅꜱ-ᴏɴ ꜱʜᴏᴡᴄᴀꜱᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ʜɪɢʜʟɪɢʜᴛꜱ ᴘʀᴀᴄᴛɪᴄᴀʟ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ ᴛʜᴀᴛ ᴛᴜʀɴ ꜰᴏᴜɴᴅᴀᴛɪᴏɴᴀʟ ᴄᴏɴᴄᴇᴘᴛꜱ ɪɴᴛᴏ ᴡᴏʀᴋɪɴɢ ᴄᴏᴅᴇ. ᴛʜᴇ ᴘʀᴏᴊᴇᴄᴛ ɢʀɪᴅ ʙᴀʟᴀɴᴄᴇꜱ ᴀᴄᴛɪᴠᴇ ᴠɪꜱᴜᴀʟ ꜰᴏᴄᴜꜱ ᴡɪᴛʜ ᴄʟᴇᴀɴ, ꜱᴄᴀɴɴᴀʙʟᴇ ʀᴇꜱᴛɪɴɢ ᴄᴀʀᴅꜱ ᴛᴏ ɢᴜɪᴅᴇ ᴠɪꜱɪᴛᴏʀ ᴀᴛᴛᴇɴᴛɪᴏɴ ɴᴀᴛᴜʀᴀʟʟʏ:   ᴘʏᴛʜᴏɴ (ᴘʏᴛʜᴏɴ): ᴀ ᴄᴜʀᴀᴛᴇᴅ ᴄᴏʟʟᴇᴄᴛɪᴏɴ ᴏꜰ ᴘʏᴛʜᴏɴ ᴇxᴘᴇʀɪᴍᴇɴᴛꜱ, ᴘʀᴏɢʀᴀᴍᴍɪɴɢ ᴇxᴇʀᴄɪꜱᴇꜱ, ᴀɴᴅ ꜱᴍᴀʟʟ ᴜᴛɪʟɪᴛʏ ꜱᴄʀɪᴘᴛꜱ. ᴠɪꜱᴜᴀʟʟʏ, ᴛʜɪꜱ ᴄᴀʀᴅ ꜱᴇʀᴠᴇꜱ ᴀꜱ ᴛʜᴇ ᴀᴄᴛɪᴠᴇ ꜱᴘᴏᴛʟɪɢʜᴛ—ꜰᴇᴀᴛᴜʀɪɴɢ ᴀ ɢʟᴏᴡɪɴɢ ʙᴏʀᴅᴇʀ ᴏɴ ʜᴏᴠᴇʀ, ᴀ ʀᴇᴅ ᴀᴄᴛɪᴏɴ ɪᴄᴏɴ, ᴀɴᴅ ᴀ ᴘʀᴏᴍɪɴᴇɴᴛ ɢʀᴀᴅɪᴇɴᴛ ᴇxᴘʟᴏʀᴇ ʙᴜᴛᴛᴏɴ.ᴍʟ ᴇxᴘᴇʀɪᴍᴇɴᴛ (ᴀɪ / ᴍʟ): ᴀɴ ᴇᴀʀʟʏ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ ᴇxᴘᴇʀɪᴍᴇɴᴛ ꜰᴏᴄᴜꜱᴇᴅ ᴏɴ ᴇxᴘʟᴏʀɪɴɢ ᴅᴀᴛᴀ ᴘɪᴘᴇʟɪɴᴇꜱ ᴀɴᴅ ᴜɴᴅᴇʀꜱᴛᴀɴᴅɪɴɢ ʜᴏᴡ ᴍᴏᴅᴇʟꜱ ɢᴇɴᴇʀᴀᴛᴇ ᴘʀᴇᴅɪᴄᴛɪᴏɴꜱ. ɪᴛ ɪꜱ ᴘʀᴇꜱᴇɴᴛᴇᴅ ᴀꜱ ᴀ ʀᴇꜱᴛɪɴɢ ᴅᴀʀᴋ ᴄᴀʀᴅ ᴄᴏᴍᴘʟᴇᴛᴇ ᴡɪᴛʜ ᴀ Qᴜɪᴄᴋ-ʟᴀᴜɴᴄʜ ᴀʀʀᴏᴡ.ᴘᴏʀᴛꜰᴏʟɪᴏ (ᴡᴇʙ): ᴀ ᴍᴏᴅᴇʀɴ, ʀᴇꜱᴘᴏɴꜱɪᴠᴇ ᴡᴇʙꜱɪᴛᴇ ᴇxᴘᴇʀɪᴍᴇɴᴛ ᴛʜᴀᴛ ʙʟᴇɴᴅꜱ ᴠɪꜱᴜᴀʟ ᴅᴇꜱɪɢɴ, ꜱᴍᴏᴏᴛʜ ᴀɴɪᴍᴀᴛɪᴏɴ, ᴀɴᴅ ᴄʟᴇᴀɴ ꜰʀᴏɴᴛᴇɴᴅ ᴄᴏᴅᴇ. ʟɪᴋᴇ ᴛʜᴇ ᴍʟ ᴇxᴘᴇʀɪᴍᴇɴᴛ, ɪᴛ ꜱɪᴛꜱ ᴀꜱ ᴀ ʀᴇꜱᴛɪɴɢ ᴅᴀʀᴋ ᴄᴀʀᴅ ᴡɪᴛʜ ᴀ Qᴜɪᴄᴋ-ʟᴀᴜɴᴄʜ ᴀʀʀᴏᴡ ꜰᴏʀ ꜱᴇᴀᴍʟᴇꜱꜱ ɴᴀᴠɪɢᴀᴛɪᴏɴ.
+</h6>
 
 | Project Card | Category | Description | State / Action |
 | :--- | :--- | :--- | :--- |
@@ -141,18 +143,18 @@
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀Text contrast</strong></summary>
+  <summary><strong>🌀 Ensure strong text contrast for effortless readability</strong></summary>
   <h6>The subheadline (*"EVERY PROJECT IS AN OPPORTUNITY..."*) and the body text inside all three cards are very dark gray on a near-black background, making them hard to read. Bumping them up to a lighter muted gray (`#9ca3af` or `#a1a1aa`) will immediately improve legibility.
     </h6>
 </details>
 
 <details>
-  <summary><strong>🌀Action links</strong></summary>
+  <summary><strong>🌀 Make action links clear, distinct, and easy to spot</strong></summary>
  <h6> Make sure the `Explore` button and the play-arrow icons link directly to live demos or specific GitHub repositories under your `CODE-X-Plus` account so visitors can inspect the code right away.
  </h6></details>
  
 <details>
-  <summary><strong>🌀Card consistency</strong></summary>
+  <summary><strong>🌀 Keep card styling consistent across the layout</strong></summary>
   <h6>The active glow, violet ambient wash, and `Explore` button on the **PYTHON** card look sharp—apply that same hover/focus transition evenly to **ML EXPERIMENT** and **PORTFOLIO** so the whole row feels responsive.
   </h6></details>
 
@@ -166,7 +168,7 @@
 ---
 ## ❯❯❯❯ ᴍʏ ʟᴇᴀʀɴɪɴɢ ᴊᴏᴜʀɴᴇʏ — ᴍᴏᴍᴇɴᴛᴜᴍ & ᴠɪꜱᴜᴀʟ ᴀɴᴄʜᴏʀ
 
-​ᴀɴᴄʜᴏʀᴇᴅ ʙʏ ᴀ ʟᴜᴍɪɴᴏᴜꜱ ɢᴇᴏᴍᴇᴛʀɪᴄ ʀɪɴɢ ꜱᴇᴛ ᴀɢᴀɪɴꜱᴛ ᴀ ᴅᴀʀᴋ ᴄᴀɴᴠᴀꜱ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴛʜᴇ ᴛʜᴇᴍᴇ ᴏꜰ ʟᴏɴɢ-ᴛᴇʀᴍ, ᴄᴜᴍᴜʟᴀᴛɪᴠᴇ ɢʀᴏᴡᴛʜ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅʟɪɴᴇ "ʏᴏᴜ ꜱᴛᴇᴀᴅɪʟʏ ɢᴀɪɴ ɪᴍᴘᴀᴄᴛꜰᴜʟ ᴍᴏᴍᴇɴᴛᴜᴍ." ᴀꜱ ᴠɪꜱɪᴛᴏʀꜱ ꜱᴄʀᴏʟʟ ᴅᴇᴇᴘʟʏ ɪɴᴛᴏ ᴛʜᴇ ꜱᴛᴏʀʏ, ᴀ ꜱᴛɪᴄᴋʏ ᴘɪʟʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ʙᴀʀ ʀᴇᴍᴀɪɴꜱ ᴀᴄᴄᴇꜱꜱɪʙʟᴇ, ʀᴇ-ꜱᴜʀꜰᴀᴄɪɴɢ ᴀʙᴏᴜᴛ, ꜱᴋɪʟʟꜱ, ᴘʀᴏᴊᴇᴄᴛꜱ, ʟᴇᴀʀɴɪɴɢ, ᴀɴᴅ ʟᴇᴛ'ꜱ ᴛᴀʟᴋ ꜱᴏ ᴛᴏᴘ-ʟᴇᴠᴇʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ɪꜱ ᴀʟᴡᴀʏꜱ ᴡɪᴛʜɪɴ ʀᴇᴀᴄʜ.   ᴀᴛ ᴛʜᴇ ᴄᴇɴᴛᴇʀ ᴏꜰ ᴛʜᴇ ᴠɪꜱᴜᴀʟ ᴄᴏᴍᴘᴏꜱɪᴛɪᴏɴ ꜱɪᴛꜱ ᴀ ɢʟᴏᴡɪɴɢ ᴀᴍʙᴇʀ-ᴛᴏ-ᴠɪᴏʟᴇᴛ ᴄɪʀᴄᴜʟᴀʀ ʀɪɴɢ ᴡɪᴛʜ ᴀ ʀᴀᴅɪᴀʟ ʟᴀᴛᴛɪᴄᴇ ᴀɴᴅ ᴀ ʙʀɪɢʜᴛ ᴄᴏʀᴇ, ᴀᴄᴛɪɴɢ ᴀꜱ ᴀ ᴍᴇᴛᴀᴘʜᴏʀ ꜰᴏʀ ɪᴛᴇʀᴀᴛɪᴠᴇ ʟᴇᴀʀɴɪɴɢ. ᴘᴀɪʀᴇᴅ ᴡɪᴛʜ ᴛʜᴇ + ᴍʏ ʟᴇᴀʀɴɪɴɢ ᴊᴏᴜʀɴᴇʏ ʙᴀᴅɢᴇ, ᴛʜᴇ ꜱᴇᴄᴛɪᴏɴ ꜰʀᴀᴍᴇꜱ ᴘʀᴏɢʀᴇꜱꜱ ᴀꜱ ꜱᴏᴍᴇᴛʜɪɴɢ ʙᴜɪʟᴛ ꜱᴛᴇᴀᴅɪʟʏ ʀᴀᴛʜᴇʀ ᴛʜᴀɴ ᴏᴠᴇʀɴɪɢʜᴛ. ɪᴛꜱ ꜱᴜᴘᴘᴏʀᴛɪɴɢ ᴄᴀᴘᴛɪᴏɴ ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴀ ɢʀᴏᴜɴᴅᴇᴅ, ꜱᴛᴜᴅᴇɴᴛ-ꜰɪʀꜱᴛ ᴛᴏɴᴇ: "ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴋɴᴏᴡ ᴇᴠᴇʀʏᴛʜɪɴɢ ᴀᴛ ᴏɴᴄᴇ. ᴇᴠᴇʀʏ ᴄᴏɴᴄᴇᴘᴛ ᴇxᴘᴀɴᴅꜱ ᴏɴ ᴡʜᴀᴛ ᴄᴀᴍᴇ ʙᴇꜰᴏʀᴇ. ᴇᴠᴇʀʏ ᴘʀᴏᴊᴇᴄᴛ ʙᴜɪʟᴅꜱ ᴏɴ ᴛʜᴇ ʟᴀꜱᴛ."
+​<h6>ᴀɴᴄʜᴏʀᴇᴅ ʙʏ ᴀ ʟᴜᴍɪɴᴏᴜꜱ ɢᴇᴏᴍᴇᴛʀɪᴄ ʀɪɴɢ ꜱᴇᴛ ᴀɢᴀɪɴꜱᴛ ᴀ ᴅᴀʀᴋ ᴄᴀɴᴠᴀꜱ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴛʜᴇ ᴛʜᴇᴍᴇ ᴏꜰ ʟᴏɴɢ-ᴛᴇʀᴍ, ᴄᴜᴍᴜʟᴀᴛɪᴠᴇ ɢʀᴏᴡᴛʜ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅʟɪɴᴇ "ʏᴏᴜ ꜱᴛᴇᴀᴅɪʟʏ ɢᴀɪɴ ɪᴍᴘᴀᴄᴛꜰᴜʟ ᴍᴏᴍᴇɴᴛᴜᴍ." ᴀꜱ ᴠɪꜱɪᴛᴏʀꜱ ꜱᴄʀᴏʟʟ ᴅᴇᴇᴘʟʏ ɪɴᴛᴏ ᴛʜᴇ ꜱᴛᴏʀʏ, ᴀ ꜱᴛɪᴄᴋʏ ᴘɪʟʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ʙᴀʀ ʀᴇᴍᴀɪɴꜱ ᴀᴄᴄᴇꜱꜱɪʙʟᴇ, ʀᴇ-ꜱᴜʀꜰᴀᴄɪɴɢ ᴀʙᴏᴜᴛ, ꜱᴋɪʟʟꜱ, ᴘʀᴏᴊᴇᴄᴛꜱ, ʟᴇᴀʀɴɪɴɢ, ᴀɴᴅ ʟᴇᴛ'ꜱ ᴛᴀʟᴋ ꜱᴏ ᴛᴏᴘ-ʟᴇᴠᴇʟ ɴᴀᴠɪɢᴀᴛɪᴏɴ ɪꜱ ᴀʟᴡᴀʏꜱ ᴡɪᴛʜɪɴ ʀᴇᴀᴄʜ.   ᴀᴛ ᴛʜᴇ ᴄᴇɴᴛᴇʀ ᴏꜰ ᴛʜᴇ ᴠɪꜱᴜᴀʟ ᴄᴏᴍᴘᴏꜱɪᴛɪᴏɴ ꜱɪᴛꜱ ᴀ ɢʟᴏᴡɪɴɢ ᴀᴍʙᴇʀ-ᴛᴏ-ᴠɪᴏʟᴇᴛ ᴄɪʀᴄᴜʟᴀʀ ʀɪɴɢ ᴡɪᴛʜ ᴀ ʀᴀᴅɪᴀʟ ʟᴀᴛᴛɪᴄᴇ ᴀɴᴅ ᴀ ʙʀɪɢʜᴛ ᴄᴏʀᴇ, ᴀᴄᴛɪɴɢ ᴀꜱ ᴀ ᴍᴇᴛᴀᴘʜᴏʀ ꜰᴏʀ ɪᴛᴇʀᴀᴛɪᴠᴇ ʟᴇᴀʀɴɪɴɢ. ᴘᴀɪʀᴇᴅ ᴡɪᴛʜ ᴛʜᴇ + ᴍʏ ʟᴇᴀʀɴɪɴɢ ᴊᴏᴜʀɴᴇʏ ʙᴀᴅɢᴇ, ᴛʜᴇ ꜱᴇᴄᴛɪᴏɴ ꜰʀᴀᴍᴇꜱ ᴘʀᴏɢʀᴇꜱꜱ ᴀꜱ ꜱᴏᴍᴇᴛʜɪɴɢ ʙᴜɪʟᴛ ꜱᴛᴇᴀᴅɪʟʏ ʀᴀᴛʜᴇʀ ᴛʜᴀɴ ᴏᴠᴇʀɴɪɢʜᴛ. ɪᴛꜱ ꜱᴜᴘᴘᴏʀᴛɪɴɢ ᴄᴀᴘᴛɪᴏɴ ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴀ ɢʀᴏᴜɴᴅᴇᴅ, ꜱᴛᴜᴅᴇɴᴛ-ꜰɪʀꜱᴛ ᴛᴏɴᴇ: "ɴᴏ ɴᴇᴇᴅ ᴛᴏ ᴋɴᴏᴡ ᴇᴠᴇʀʏᴛʜɪɴɢ ᴀᴛ ᴏɴᴄᴇ. ᴇᴠᴇʀʏ ᴄᴏɴᴄᴇᴘᴛ ᴇxᴘᴀɴᴅꜱ ᴏɴ ᴡʜᴀᴛ ᴄᴀᴍᴇ ʙᴇꜰᴏʀᴇ. ᴇᴠᴇʀʏ ᴘʀᴏᴊᴇᴄᴛ ʙᴜɪʟᴅꜱ ᴏɴ ᴛʜᴇ ʟᴀꜱᴛ."</h6>
 
 | Element | Role | Visual & UX Takeaway |
 | :--- | :--- | :--- |
@@ -177,18 +179,18 @@
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀Caption contrast</strong></summary> 
+  <summary><strong>🌀 Maintain clear caption contrast so supporting text stays legible</strong></summary> 
   <h6>Just like the previous dark section, the sub-caption is very dim against the near-black backdrop; raising it to a soft cool gray (`#9ca3af`) will make the message much easier to read.
     </h6>
 </details>
 
 <details>
-  <summary><strong>🌀Motion restraint</strong></summary> 
+  <summary><strong>🌀 Exercise motion restraint with subtle, purposeful animations</strong></summary> 
   <h6>If the geometric ring rotates or pulses on scroll, respect `prefers-reduced-motion` so users sensitive to animation get a calm static view.
   </h6></details>
   
 <details>
-  <summary><strong>🌀Navigation polish</strong></summary> 
+  <summary><strong>🌀 Polish navigation for effortless, intuitive browsing</strong></summary> 
   <h6>Keep the active nav link (`LEARNING`) highlighted when this band is in view so scroll-spy feedback matches the section badge.
   </h6></details>
 
@@ -202,7 +204,7 @@
 ---
 ## ❯❯❯❯ ᴇᴅᴜᴄᴀᴛɪᴏɴ — ᴀᴄᴀᴅᴇᴍɪᴄ ʙᴀᴄᴋɢʀᴏᴜɴᴅ ꜱᴇᴄᴛɪᴏɴ
 
-ᴛʀᴀɴꜱɪᴛɪᴏɴɪɴɢ ʙᴀᴄᴋ ᴛᴏ ᴀ ʙʀɪɢʜᴛ, ʟᴀᴠᴇɴᴅᴇʀ-ᴀᴄᴄᴇɴᴛᴇᴅ ꜱᴜʀꜰᴀᴄᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ᴀɴᴄʜᴏʀꜱ ꜱᴜᴍɪᴛ'ꜱ ᴀᴄᴀᴅᴇᴍɪᴄ ᴘʀᴏꜰɪʟᴇ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅɪɴɢ "ꜱᴛᴀʀᴛɪɴɢ ᴡɪᴛʜ ᴄᴜʀɪᴏꜱɪᴛʏ. ɢʀᴏᴡɪɴɢ ᴡɪᴛʜ ᴄᴏɴꜱɪꜱᴛᴇɴᴄʏ." ᴀɴ ᴇᴅᴜᴄᴀᴛɪᴏɴ ᴘɪʟʟ ʙᴀᴅɢᴇ ᴀᴄᴄᴇɴᴛᴇᴅ ᴡɪᴛʜ ᴀ ɢʀᴀᴅᴜᴀᴛɪᴏɴ ᴄᴀᴘ ɪᴄᴏɴ ᴄʟᴇᴀʀʟʏ ꜱᴇᴘᴀʀᴀᴛᴇꜱ ꜰᴏʀᴍᴀʟ ᴀᴄᴀᴅᴇᴍɪᴄ ᴄʀᴇᴅᴇɴᴛɪᴀʟꜱ ꜰʀᴏᴍ ᴘᴇʀꜱᴏɴᴀʟ ᴘʀᴏᴊᴇᴄᴛꜱ ᴀɴᴅ ꜱᴋɪʟʟꜱ.   ᴛʜᴇ ꜱᴇᴄᴛɪᴏɴ ꜰᴇᴀᴛᴜʀᴇꜱ ᴀ ᴄʟᴇᴀɴ, ꜱɪɴɢʟᴇ-ᴄᴀʀᴅ ᴛɪᴍᴇʟɪɴᴇ ᴇɴᴛʀʏ ꜱᴘᴀɴɴɪɴɢ 2025 – ᴘʀᴇꜱᴇɴᴛ ᴡɪᴛʜ ᴀ ᴄᴜʀʀᴇɴᴛʟʏ ꜱᴛᴜᴅʏɪɴɢ ꜱᴛᴀᴛᴜꜱ ɪɴᴅɪᴄᴀᴛᴏʀ. ɪᴛ ʜɪɢʜʟɪɢʜᴛꜱ ᴛʜᴇ ʙᴀᴄʜᴇʟᴏʀ ᴏꜰ ᴛᴇᴄʜɴᴏʟᴏɢʏ ɪɴ ᴄᴏᴍᴘᴜᴛᴇʀ ꜱᴄɪᴇɴᴄᴇ & ᴇɴɢɪɴᴇᴇʀɪɴɢ, ᴇᴍᴘʜᴀꜱɪᴢɪɴɢ ᴀ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ꜱᴛᴜᴅᴇɴᴛ'ꜱ ɢʀᴏᴡɪɴɢ ꜱᴘᴇᴄɪᴀʟɪᴢᴀᴛɪᴏɴ ɪɴᴛᴇʀᴇꜱᴛ ɪɴ ᴀʀᴛɪꜰɪᴄɪᴀʟ ɪɴᴛᴇʟʟɪɢᴇɴᴄᴇ ᴀɴᴅ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ.
+<h6>ᴛʀᴀɴꜱɪᴛɪᴏɴɪɴɢ ʙᴀᴄᴋ ᴛᴏ ᴀ ʙʀɪɢʜᴛ, ʟᴀᴠᴇɴᴅᴇʀ-ᴀᴄᴄᴇɴᴛᴇᴅ ꜱᴜʀꜰᴀᴄᴇ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ᴀɴᴄʜᴏʀꜱ ꜱᴜᴍɪᴛ'ꜱ ᴀᴄᴀᴅᴇᴍɪᴄ ᴘʀᴏꜰɪʟᴇ ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅɪɴɢ "ꜱᴛᴀʀᴛɪɴɢ ᴡɪᴛʜ ᴄᴜʀɪᴏꜱɪᴛʏ. ɢʀᴏᴡɪɴɢ ᴡɪᴛʜ ᴄᴏɴꜱɪꜱᴛᴇɴᴄʏ." ᴀɴ ᴇᴅᴜᴄᴀᴛɪᴏɴ ᴘɪʟʟ ʙᴀᴅɢᴇ ᴀᴄᴄᴇɴᴛᴇᴅ ᴡɪᴛʜ ᴀ ɢʀᴀᴅᴜᴀᴛɪᴏɴ ᴄᴀᴘ ɪᴄᴏɴ ᴄʟᴇᴀʀʟʏ ꜱᴇᴘᴀʀᴀᴛᴇꜱ ꜰᴏʀᴍᴀʟ ᴀᴄᴀᴅᴇᴍɪᴄ ᴄʀᴇᴅᴇɴᴛɪᴀʟꜱ ꜰʀᴏᴍ ᴘᴇʀꜱᴏɴᴀʟ ᴘʀᴏᴊᴇᴄᴛꜱ ᴀɴᴅ ꜱᴋɪʟʟꜱ.   ᴛʜᴇ ꜱᴇᴄᴛɪᴏɴ ꜰᴇᴀᴛᴜʀᴇꜱ ᴀ ᴄʟᴇᴀɴ, ꜱɪɴɢʟᴇ-ᴄᴀʀᴅ ᴛɪᴍᴇʟɪɴᴇ ᴇɴᴛʀʏ ꜱᴘᴀɴɴɪɴɢ 2025 – ᴘʀᴇꜱᴇɴᴛ ᴡɪᴛʜ ᴀ ᴄᴜʀʀᴇɴᴛʟʏ ꜱᴛᴜᴅʏɪɴɢ ꜱᴛᴀᴛᴜꜱ ɪɴᴅɪᴄᴀᴛᴏʀ. ɪᴛ ʜɪɢʜʟɪɢʜᴛꜱ ᴛʜᴇ ʙᴀᴄʜᴇʟᴏʀ ᴏꜰ ᴛᴇᴄʜɴᴏʟᴏɢʏ ɪɴ ᴄᴏᴍᴘᴜᴛᴇʀ ꜱᴄɪᴇɴᴄᴇ & ᴇɴɢɪɴᴇᴇʀɪɴɢ, ᴇᴍᴘʜᴀꜱɪᴢɪɴɢ ᴀ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ꜱᴛᴜᴅᴇɴᴛ'ꜱ ɢʀᴏᴡɪɴɢ ꜱᴘᴇᴄɪᴀʟɪᴢᴀᴛɪᴏɴ ɪɴᴛᴇʀᴇꜱᴛ ɪɴ ᴀʀᴛɪꜰɪᴄɪᴀʟ ɪɴᴛᴇʟʟɪɢᴇɴᴄᴇ ᴀɴᴅ ᴍᴀᴄʜɪɴᴇ ʟᴇᴀʀɴɪɴɢ.</h6>
 
 | Element | Details | Visual & UX Role |
 | :--- | :--- | :--- |
@@ -214,17 +216,17 @@
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀Start year check</strong></summary>  
+  <summary><strong>🌀 Verify the start year for accuracy across all entries</strong></summary>  
   <h6>The card currently displays **`2025 — Present`**, while your B.Tech classes started in **August 2026**—update that to **`2026 — Present`** so your timeline matches your resume and LinkedIn profile.
   </h6></details>
   
 <details>
-  <summary><strong>🌀Institution detail</strong></summary> 
+  <summary><strong>🌀 Add clear institution details to provide full context</strong></summary> 
    <h6>Adding **College of Engineering and Management, Kolaghat (CEMK)** and **MAKAUT** directly beneath *"Computer Science & Engineering"* makes the card immediately credible for internships and collaborations.
    </h6></details>
    
 <details>
-  <summary><strong>🌀Card border</strong></summary>  
+  <summary><strong>🌀 Refine card borders for crisp, defined structure</strong></summary>  
    <h6>Just like your foundation cards above, adding a faint `1px` border or slightly deeper shadow keeps the white education card crisp against the soft white background.
    </h6></details>
 
@@ -238,11 +240,12 @@
 ---
 ## ❯❯❯❯ ᴡʜᴇʀᴇ ɪ ᴀᴍ ɴᴏᴡ — ꜱɴᴀᴘꜱʜᴏᴛ & ᴄᴛᴀ ꜱᴇᴄᴛɪᴏɴ
 
-ᴀᴄᴛɪɴɢ ᴀꜱ ᴀ ʀᴇꜰʟᴇᴄᴛɪᴠᴇ ᴛʀᴀɴꜱɪᴛɪᴏɴ ʙᴇꜰᴏʀᴇ ᴛʜᴇ ꜰɪɴᴀʟ ꜰᴏᴏᴛᴇʀ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ɢʀᴏᴜɴᴅꜱ ᴛʜᴇ ᴘᴏʀᴛꜰᴏʟɪᴏ ɪɴ ꜱᴜᴍɪᴛ'ꜱ ᴄᴜʀʀᴇɴᴛ ꜱᴛᴀɢᴇ ᴏꜰ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴛʜʀᴏᴜɢʜ ᴛʜᴇ + ᴡʜᴇʀᴇ ɪ ᴀᴍ ɴᴏᴡ ʙᴀᴅɢᴇ. ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅʟɪɴᴇ "ꜰʀᴏᴍ ʟᴇᴀʀɴɪɴɢ ᴄᴏɴᴄᴇᴘᴛꜱ ᴛᴏ ʙᴜɪʟᴅɪɴɢ ᴄᴏɴꜰɪᴅᴇɴᴄᴇ," ɢʀᴏᴡᴛʜ-ꜰᴏᴄᴜꜱᴇᴅ ꜱᴜʙᴄᴏᴘʏ ꜱᴇᴛꜱ ʀᴇᴀʟɪꜱᴛɪᴄ ᴇxᴘᴇᴄᴛᴀᴛɪᴏɴꜱ ᴡʜɪʟᴇ ꜱɪɢɴᴀʟɪɴɢ ꜰᴏʀᴡᴀʀᴅ ᴍᴏᴍᴇɴᴛᴜᴍ. ᴀ ᴘʀᴏᴍɪɴᴇɴᴛ ᴄᴏɴɴᴇᴄᴛ ᴡɪᴛʜ ᴍᴇ! ᴘɪʟʟ ʙᴜᴛᴛᴏɴ—ꜱᴛʏʟᴇᴅ ᴡɪᴛʜ ᴀɴ ᴇᴍʙʟᴇᴍ ᴀɴᴅ ɢʀᴀᴅɪᴇɴᴛ ɢʟᴏᴡ—ᴘʀᴏᴠɪᴅᴇꜱ ᴀ ᴄʟᴇᴀʀ ᴄᴏɴᴠᴇʀꜱɪᴏɴ ᴀᴄᴛɪᴏɴ ᴀᴛ ᴛʜᴇ ᴇɴᴅ ᴏꜰ ᴛʜᴇ ɴᴀʀʀᴀᴛɪᴠᴇ.   ᴀʟᴏɴɢꜱɪᴅᴇ ᴛʜᴇ ᴄᴏᴘʏ, ᴛʜʀᴇᴇ ᴄᴏɴᴄɪꜱᴇ ᴍᴇᴛʀɪᴄ ᴄᴀʀᴅꜱ ꜱᴜᴍᴍᴀʀɪᴢᴇ ᴛʜᴇ ᴊᴏᴜʀɴᴇʏ ꜱᴏ ꜰᴀʀ:
+<h6>ᴀᴄᴛɪɴɢ ᴀꜱ ᴀ ʀᴇꜰʟᴇᴄᴛɪᴠᴇ ᴛʀᴀɴꜱɪᴛɪᴏɴ ʙᴇꜰᴏʀᴇ ᴛʜᴇ ꜰɪɴᴀʟ ꜰᴏᴏᴛᴇʀ, ᴛʜɪꜱ ꜱᴇᴄᴛɪᴏɴ ɢʀᴏᴜɴᴅꜱ ᴛʜᴇ ᴘᴏʀᴛꜰᴏʟɪᴏ ɪɴ ꜱᴜᴍɪᴛ'ꜱ ᴄᴜʀʀᴇɴᴛ ꜱᴛᴀɢᴇ ᴏꜰ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ ᴛʜʀᴏᴜɢʜ ᴛʜᴇ + ᴡʜᴇʀᴇ ɪ ᴀᴍ ɴᴏᴡ ʙᴀᴅɢᴇ. ᴜɴᴅᴇʀ ᴛʜᴇ ʜᴇᴀᴅʟɪɴᴇ "ꜰʀᴏᴍ ʟᴇᴀʀɴɪɴɢ ᴄᴏɴᴄᴇᴘᴛꜱ ᴛᴏ ʙᴜɪʟᴅɪɴɢ ᴄᴏɴꜰɪᴅᴇɴᴄᴇ," ɢʀᴏᴡᴛʜ-ꜰᴏᴄᴜꜱᴇᴅ ꜱᴜʙᴄᴏᴘʏ ꜱᴇᴛꜱ ʀᴇᴀʟɪꜱᴛɪᴄ ᴇxᴘᴇᴄᴛᴀᴛɪᴏɴꜱ ᴡʜɪʟᴇ ꜱɪɢɴᴀʟɪɴɢ ꜰᴏʀᴡᴀʀᴅ ᴍᴏᴍᴇɴᴛᴜᴍ. ᴀ ᴘʀᴏᴍɪɴᴇɴᴛ ᴄᴏɴɴᴇᴄᴛ ᴡɪᴛʜ ᴍᴇ! ᴘɪʟʟ ʙᴜᴛᴛᴏɴ—ꜱᴛʏʟᴇᴅ ᴡɪᴛʜ ᴀɴ ᴇᴍʙʟᴇᴍ ᴀɴᴅ ɢʀᴀᴅɪᴇɴᴛ ɢʟᴏᴡ—ᴘʀᴏᴠɪᴅᴇꜱ ᴀ ᴄʟᴇᴀʀ ᴄᴏɴᴠᴇʀꜱɪᴏɴ ᴀᴄᴛɪᴏɴ ᴀᴛ ᴛʜᴇ ᴇɴᴅ ᴏꜰ ᴛʜᴇ ɴᴀʀʀᴀᴛɪᴠᴇ.   ᴀʟᴏɴɢꜱɪᴅᴇ ᴛʜᴇ ᴄᴏᴘʏ, ᴛʜʀᴇᴇ ᴄᴏɴᴄɪꜱᴇ ᴍᴇᴛʀɪᴄ ᴄᴀʀᴅꜱ ꜱᴜᴍᴍᴀʀɪᴢᴇ ᴛʜᴇ ᴊᴏᴜʀɴᴇʏ ꜱᴏ ꜰᴀʀ:
 
 01 — ʏᴇᴀʀ ᴏꜰ ᴄꜱᴇ: ᴀɴᴄʜᴏʀꜱ ꜱᴜᴍɪᴛ'ꜱ ꜰɪʀꜱᴛ-ʏᴇᴀʀ ᴜɴᴅᴇʀɢʀᴀᴅᴜᴀᴛᴇ ꜱᴛᴀɴᴅɪɴɢ ᴀᴛ ᴄᴇᴍᴋ ᴜɴᴅᴇʀ ᴍᴀᴋᴀᴜᴛ.04+
 
 02 — ᴀʀᴇᴀꜱ ᴇxᴘʟᴏʀɪɴɢ: ᴍᴀᴘꜱ ᴅɪʀᴇᴄᴛʟʏ ᴛᴏ ᴛʜᴇ ᴄᴏʀᴇ ꜰᴏᴄᴜꜱ ᴘɪʟʟᴀʀꜱ ᴏꜰ ᴘʏᴛʜᴏɴ, ᴀɪ & ᴍʟ, ᴡᴇʙ ᴅᴇᴠᴇʟᴏᴘᴍᴇɴᴛ, ᴀɴᴅ ᴘʀᴏʙʟᴇᴍ ꜱᴏʟᴠɪɴɢ.∞ — ᴛʜɪɴɢꜱ ᴛᴏ ʟᴇᴀʀɴ: ʀᴇɪɴꜰᴏʀᴄᴇꜱ ᴀ ᴍɪɴᴅꜱᴇᴛ ᴏꜰ ʟɪꜰᴇʟᴏɴɢ ᴄᴜʀɪᴏꜱɪᴛʏ ᴏᴠᴇʀ ꜱᴛᴀᴛɪᴄ ᴄʀᴇᴅᴇɴᴛɪᴀʟꜱ.
+</h6>
 
 | Element | Content / Metric | Visual & UX Role |
 | :--- | :--- | :--- |
@@ -255,15 +258,15 @@
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀CTA punctuation</strong></summary> 
+  <summary><strong>🌀 Keep CTA punctuation clean and consistent across every button</strong></summary> 
   <h6> Notice `CONNECT WITH ME !` has a space before the exclamation mark (`ME !`); tightening it to `CONNECT WITH ME!` keeps the button typography crisp.
   </h6></details>
 <details>
-  <summary><strong>🌀Card borders & hover states</strong></summary> 
+  <summary><strong>🌀 Refine card borders and hover states for crisp visual feedback</strong></summary> 
   <h6> Adding a subtle `1px` border (`rgba(255, 255, 255, 0.08)`) and gentle ambient tint on hover will help the three dark metric tiles stand out cleanly against the side glow.
   </h6></details>
 <details>
-  <summary><strong>🌀Direct contact routing</strong></summary>
+  <summary><strong>🌀 Set up direct contact routing so inquiries reach the right place</strong></summary>
   <h6> Wire `CONNECT WITH ME!` to an anchor (`#contact`), email link, or GitHub/LinkedIn profile (`CODE-X-Plus`) so it works immediately in static hosting like GitHub Pages.
   </h6></details>
 
@@ -281,8 +284,8 @@ If that's the last screenshot, let me know and I can stitch all seven sections i
 ---
 ## ❯❯❯❯ ᴡʜᴀᴛ ᴛᴏ ᴇxᴘᴇᴄᴛ — ᴄᴏɴᴛᴀᴄᴛ & ᴄʟᴏꜱɪɴɢ ᴄᴛᴀ ꜱᴇᴄᴛɪᴏɴ
 
-​​🇫​​🇷​​🇦​​🇲​​🇪​​🇩​ ​🇧​​🇾​ ​🇦​ ​🇨​​🇺​​🇷​​🇻​​🇪​​🇩​ ​🇻​​🇮​​🇴​​🇱​​🇪​​🇹​ ​🇭​​🇴​​🇷​​🇮​​🇿​​🇴​​🇳​ ​🇬​​🇱​​🇴​​🇼​ ​🇦​​🇨​​🇷​​🇴​​🇸​​🇸​ ​🇹​​🇭​​🇪​ ​🇹​​🇴​​🇵​ ​🇴​​🇫​ ​🇦​ ​🇩​​🇦​​🇷​​🇰​ ​🇨​​🇦​​🇳​​🇻​​🇦​​🇸​, ​🇹​​🇭​​🇮​​🇸​ ​🇨​​🇱​​🇴​​🇸​​🇮​​🇳​​🇬​ ​🇧​​🇦​​🇳​​🇩​ ​🇧​​🇷​​🇮​​🇳​​🇬​​🇸​ ​🇹​​🇭​​🇪​ ​🇵​​🇴​​🇷​​🇹​​🇫​​🇴​​🇱​​🇮​​🇴​ ​🇹​​🇴​ ​🇦​ ​🇩​​🇪​​🇨​​🇮​​🇸​​🇮​​🇻​​🇪​, ​🇮​​🇳​​🇻​​🇮​​🇹​​🇮​​🇳​​🇬​ ​🇫​​🇮​​🇳​​🇮​​🇸​​🇭​. ​🇮​​🇳​​🇹​​🇷​​🇴​​🇩​​🇺​​🇨​​🇪​​🇩​ ​🇧​​🇾​ ​🇦​ ​🇼​​🇭​​🇦​​🇹​ ​🇹​​🇴​ ​🇪​​🇽​​🇵​​🇪​​🇨​​🇹​ ​🇧​​🇦​​🇩​​🇬​​🇪​ ​🇹​​🇭​​🇦​​🇹​ ​🇸​​🇮​​🇬​​🇳​​🇦​​🇱​​🇸​ ​🇨​​🇴​​🇱​​🇱​​🇦​​🇧​​🇴​​🇷​​🇦​​🇹​​🇮​​🇴​​🇳​ ​🇷​​🇪​​🇦​​🇩​​🇮​​🇳​​🇪​​🇸​​🇸​ ​🇦​​🇳​​🇩​ ​🇨​​🇱​​🇪​​🇦​​🇷​ ​🇳​​🇪​​🇽​​🇹​ ​🇸​​🇹​​🇪​​🇵​​🇸​, ​🇹​​🇭​​🇪​ ​🇸​​🇪​​🇨​​🇹​​🇮​​🇴​​🇳​ ​🇵​​🇦​​🇮​​🇷​​🇸​ ​🇹​​🇭​​🇪​ ​🇭​​🇪​​🇦​​🇩​​🇱​​🇮​​🇳​​🇪​ ❝​🇱​​🇪​​🇹​❜​🇸​ ​🇧​​🇺​​🇮​​🇱​​🇩​ ​🇸​​🇴​​🇲​​🇪​​🇹​​🇭​​🇮​​🇳​​🇬​ ​🇲​​🇪​​🇦​​🇳​​🇮​​🇳​​🇬​​🇫​​🇺​​🇱​.❝ ​🇼​​🇮​​🇹​​🇭​ ​🇦​ ​🇨​​🇴​​🇳​​🇨​​🇮​​🇸​​🇪​ ​🇸​​🇺​​🇲​​🇲​​🇦​​🇷​​🇾​ ​🇭​​🇮​​🇬​​🇭​​🇱​​🇮​​🇬​​🇭​​🇹​​🇮​​🇳​​🇬​ ​🇵​​🇾​​🇹​​🇭​​🇴​​🇳​, ​🇦​​🇮​, ​🇲​​🇱​, ​🇦​​🇳​​🇩​ ​🇨​​🇷​​🇪​​🇦​​🇹​​🇮​​🇻​​🇪​ ​🇹​​🇪​​🇨​​🇭​ ​🇬​​🇷​​🇴​​🇼​​🇹​​🇭​.   ​🇹​​🇴​ ​🇲​​🇦​​🇰​​🇪​ ​🇷​​🇪​​🇦​​🇨​​🇭​​🇮​​🇳​​🇬​ ​🇴​​🇺​​🇹​ ​🇪​​🇫​​🇫​​🇴​​🇷​​🇹​​🇱​​🇪​​🇸​​🇸​, ​🇹​​🇭​​🇷​​🇪​​🇪​ ​🇭​​🇮​​🇬​​🇭​-​🇨​​🇴​​🇳​​🇹​​🇷​​🇦​​🇸​​🇹​ ​🇵​​🇮​​🇱​​🇱​ ​🇧​​🇺​​🇹​​🇹​​🇴​​🇳​​🇸​ ​🇸​​🇮​​🇹​ ​🇵​​🇷​​🇴​​🇲​​🇮​​🇳​​🇪​​🇳​​🇹​​🇱​​🇾​ ​🇮​​🇳​ ​🇹​​🇭​​🇪​ ​🇨​​🇱​​🇴​​🇸​​🇮​​🇳​​🇬​ ​🇧​​🇦​​🇳​​🇩​⦂​🇪​​🇲​​🇦​​🇮​​🇱​ ​🇲​​🇪​⦂ ​🇦​ ​🇩​​🇮​​🇷​​🇪​​🇨​​🇹​ ​🇲​​🇦​​🇮​​🇱​​🇹​​🇴​⦂ ​🇹​​🇷​​🇮​​🇬​​🇬​​🇪​​🇷​ ​🇧​​🇺​​🇮​​🇱​​🇹​ ​🇫​​🇴​​🇷​ ​🇴​​🇵​​🇵​​🇴​​🇷​​🇹​​🇺​​🇳​​🇮​​🇹​​🇮​​🇪​​🇸​, ​🇨​​🇴​​🇱​​🇱​​🇦​​🇧​​🇴​​🇷​​🇦​​🇹​​🇮​​🇴​​🇳​​🇸​, ​🇦​​🇳​​🇩​ ​🇬​​🇪​​🇳​​🇪​​🇷​​🇦​​🇱​ ​🇮​​🇳​​🇶​​🇺​​🇮​​🇷​​🇮​​🇪​​🇸​.​🇱​​🇮​​🇳​​🇰​​🇪​​🇩​​🇮​​🇳​⦂ ​🇨​​🇴​​🇳​​🇳​​🇪​​🇨​​🇹​​🇸​ ​🇻​​🇮​​🇸​​🇮​​🇹​​🇴​​🇷​​🇸​ ​🇩​​🇮​​🇷​​🇪​​🇨​​🇹​​🇱​​🇾​ ​🇹​​🇴​ ​🇸​​🇺​​🇲​​🇮​​🇹​❜​🇸​ ​🇦​​🇨​​🇦​​🇩​​🇪​​🇲​​🇮​​🇨​ ​🇦​​🇳​​🇩​ ​🇮​​🇳​​🇹​​🇪​​🇷​​🇳​​🇸​​🇭​​🇮​​🇵​ ​🇵​​🇷​​🇴​​🇫​​🇮​​🇱​​🇪​.​🇬​​🇮​​🇹​​🇭​​🇺​​🇧​⦂ ​🇷​​🇴​​🇺​​🇹​​🇪​​🇸​ ​🇸​​🇹​​🇷​​🇦​​🇮​​🇬​​🇭​​🇹​ ​🇹​​🇴​ ​🇭​​🇮​​🇸​ ​🇨​​🇴​​🇩​​🇪​ ​🇷​​🇪​​🇵​​🇴​​🇸​​🇮​​🇹​​🇴​​🇷​​🇮​​🇪​​🇸​ ​🇺​​🇳​​🇩​​🇪​​🇷​ ​🇨​​🇴​​🇩​​🇪​-​🇽​-​🇵​​🇱​​🇺​​🇸​.
-
+​<h6>​🇫​​🇷​​🇦​​🇲​​🇪​​🇩​ ​🇧​​🇾​ ​🇦​ ​🇨​​🇺​​🇷​​🇻​​🇪​​🇩​ ​🇻​​🇮​​🇴​​🇱​​🇪​​🇹​ ​🇭​​🇴​​🇷​​🇮​​🇿​​🇴​​🇳​ ​🇬​​🇱​​🇴​​🇼​ ​🇦​​🇨​​🇷​​🇴​​🇸​​🇸​ ​🇹​​🇭​​🇪​ ​🇹​​🇴​​🇵​ ​🇴​​🇫​ ​🇦​ ​🇩​​🇦​​🇷​​🇰​ ​🇨​​🇦​​🇳​​🇻​​🇦​​🇸​, ​🇹​​🇭​​🇮​​🇸​ ​🇨​​🇱​​🇴​​🇸​​🇮​​🇳​​🇬​ ​🇧​​🇦​​🇳​​🇩​ ​🇧​​🇷​​🇮​​🇳​​🇬​​🇸​ ​🇹​​🇭​​🇪​ ​🇵​​🇴​​🇷​​🇹​​🇫​​🇴​​🇱​​🇮​​🇴​ ​🇹​​🇴​ ​🇦​ ​🇩​​🇪​​🇨​​🇮​​🇸​​🇮​​🇻​​🇪​, ​🇮​​🇳​​🇻​​🇮​​🇹​​🇮​​🇳​​🇬​ ​🇫​​🇮​​🇳​​🇮​​🇸​​🇭​. ​🇮​​🇳​​🇹​​🇷​​🇴​​🇩​​🇺​​🇨​​🇪​​🇩​ ​🇧​​🇾​ ​🇦​ ​🇼​​🇭​​🇦​​🇹​ ​🇹​​🇴​ ​🇪​​🇽​​🇵​​🇪​​🇨​​🇹​ ​🇧​​🇦​​🇩​​🇬​​🇪​ ​🇹​​🇭​​🇦​​🇹​ ​🇸​​🇮​​🇬​​🇳​​🇦​​🇱​​🇸​ ​🇨​​🇴​​🇱​​🇱​​🇦​​🇧​​🇴​​🇷​​🇦​​🇹​​🇮​​🇴​​🇳​ ​🇷​​🇪​​🇦​​🇩​​🇮​​🇳​​🇪​​🇸​​🇸​ ​🇦​​🇳​​🇩​ ​🇨​​🇱​​🇪​​🇦​​🇷​ ​🇳​​🇪​​🇽​​🇹​ ​🇸​​🇹​​🇪​​🇵​​🇸​, ​🇹​​🇭​​🇪​ ​🇸​​🇪​​🇨​​🇹​​🇮​​🇴​​🇳​ ​🇵​​🇦​​🇮​​🇷​​🇸​ ​🇹​​🇭​​🇪​ ​🇭​​🇪​​🇦​​🇩​​🇱​​🇮​​🇳​​🇪​ ❝​🇱​​🇪​​🇹​❜​🇸​ ​🇧​​🇺​​🇮​​🇱​​🇩​ ​🇸​​🇴​​🇲​​🇪​​🇹​​🇭​​🇮​​🇳​​🇬​ ​🇲​​🇪​​🇦​​🇳​​🇮​​🇳​​🇬​​🇫​​🇺​​🇱​.❝ ​🇼​​🇮​​🇹​​🇭​ ​🇦​ ​🇨​​🇴​​🇳​​🇨​​🇮​​🇸​​🇪​ ​🇸​​🇺​​🇲​​🇲​​🇦​​🇷​​🇾​ ​🇭​​🇮​​🇬​​🇭​​🇱​​🇮​​🇬​​🇭​​🇹​​🇮​​🇳​​🇬​ ​🇵​​🇾​​🇹​​🇭​​🇴​​🇳​, ​🇦​​🇮​, ​🇲​​🇱​, ​🇦​​🇳​​🇩​ ​🇨​​🇷​​🇪​​🇦​​🇹​​🇮​​🇻​​🇪​ ​🇹​​🇪​​🇨​​🇭​ ​🇬​​🇷​​🇴​​🇼​​🇹​​🇭​.   ​🇹​​🇴​ ​🇲​​🇦​​🇰​​🇪​ ​🇷​​🇪​​🇦​​🇨​​🇭​​🇮​​🇳​​🇬​ ​🇴​​🇺​​🇹​ ​🇪​​🇫​​🇫​​🇴​​🇷​​🇹​​🇱​​🇪​​🇸​​🇸​, ​🇹​​🇭​​🇷​​🇪​​🇪​ ​🇭​​🇮​​🇬​​🇭​-​🇨​​🇴​​🇳​​🇹​​🇷​​🇦​​🇸​​🇹​ ​🇵​​🇮​​🇱​​🇱​ ​🇧​​🇺​​🇹​​🇹​​🇴​​🇳​​🇸​ ​🇸​​🇮​​🇹​ ​🇵​​🇷​​🇴​​🇲​​🇮​​🇳​​🇪​​🇳​​🇹​​🇱​​🇾​ ​🇮​​🇳​ ​🇹​​🇭​​🇪​ ​🇨​​🇱​​🇴​​🇸​​🇮​​🇳​​🇬​ ​🇧​​🇦​​🇳​​🇩​⦂​🇪​​🇲​​🇦​​🇮​​🇱​ ​🇲​​🇪​⦂ ​🇦​ ​🇩​​🇮​​🇷​​🇪​​🇨​​🇹​ ​🇲​​🇦​​🇮​​🇱​​🇹​​🇴​⦂ ​🇹​​🇷​​🇮​​🇬​​🇬​​🇪​​🇷​ ​🇧​​🇺​​🇮​​🇱​​🇹​ ​🇫​​🇴​​🇷​ ​🇴​​🇵​​🇵​​🇴​​🇷​​🇹​​🇺​​🇳​​🇮​​🇹​​🇮​​🇪​​🇸​, ​🇨​​🇴​​🇱​​🇱​​🇦​​🇧​​🇴​​🇷​​🇦​​🇹​​🇮​​🇴​​🇳​​🇸​, ​🇦​​🇳​​🇩​ ​🇬​​🇪​​🇳​​🇪​​🇷​​🇦​​🇱​ ​🇮​​🇳​​🇶​​🇺​​🇮​​🇷​​🇮​​🇪​​🇸​.​🇱​​🇮​​🇳​​🇰​​🇪​​🇩​​🇮​​🇳​⦂ ​🇨​​🇴​​🇳​​🇳​​🇪​​🇨​​🇹​​🇸​ ​🇻​​🇮​​🇸​​🇮​​🇹​​🇴​​🇷​​🇸​ ​🇩​​🇮​​🇷​​🇪​​🇨​​🇹​​🇱​​🇾​ ​🇹​​🇴​ ​🇸​​🇺​​🇲​​🇮​​🇹​❜​🇸​ ​🇦​​🇨​​🇦​​🇩​​🇪​​🇲​​🇮​​🇨​ ​🇦​​🇳​​🇩​ ​🇮​​🇳​​🇹​​🇪​​🇷​​🇳​​🇸​​🇭​​🇮​​🇵​ ​🇵​​🇷​​🇴​​🇫​​🇮​​🇱​​🇪​.​🇬​​🇮​​🇹​​🇭​​🇺​​🇧​⦂ ​🇷​​🇴​​🇺​​🇹​​🇪​​🇸​ ​🇸​​🇹​​🇷​​🇦​​🇮​​🇬​​🇭​​🇹​ ​🇹​​🇴​ ​🇭​​🇮​​🇸​ ​🇨​​🇴​​🇩​​🇪​ ​🇷​​🇪​​🇵​​🇴​​🇸​​🇮​​🇹​​🇴​​🇷​​🇮​​🇪​​🇸​ ​🇺​​🇳​​🇩​​🇪​​🇷​ ​🇨​​🇴​​🇩​​🇪​-​🇽​-​🇵​​🇱​​🇺​​🇸​.
+</h6>
 
 | Action / Element | Label | Visual & UX Role |
 | :--- | :--- | :--- |
@@ -294,17 +297,17 @@ If that's the last screenshot, let me know and I can stitch all seven sections i
 
 ### 📛 Quick Design & Polish Notes
 <details>
-  <summary><strong>🌀Glow balance</strong></summary>
+  <summary><strong>🌀 Balance glow effects so accents feel subtle and intentional</strong></summary>
   <h6>The neon magenta-pink halos around the three white pill buttons pop nicely against the curved violet arc; keep hover states subtle (e.g., slight scale or glow intensity shift) so the buttons don't distract from the labels.
   </h6></details>
   
 <details>
-  <summary><strong>🌀Link hygiene</strong></summary>
+  <summary><strong>🌀 Practice good link hygiene by verifying every destination and label</strong></summary>
   <h6>Add `target="_blank" rel="noopener noreferrer"` on the external `LinkedIn` and `GitHub` links, and verify the `Email Me` link uses a valid address before publishing.
   </h6></details>
   
 <details>
-  <summary><strong>🌀Footer wrap-up</strong></summary>
+  <summary><strong>🌀 Wrap up the footer with clean, well-organized essential details</strong></summary>
   <h6>If you have a slim copyright/footer bar below this band (e.g., CEMK / MAKAUT + `CODE-X-Plus`), link it directly in the `README.md` footer too.
   </h6></details>
   
